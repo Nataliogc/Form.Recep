@@ -1,8 +1,8 @@
 // Autogenerado a partir de data/plantilla_preguntas_unica.csv
-// Actualizado: 2026-11-29T15:06:34+00:00 (293 preguntas)
+// Actualizado: 2026-11-30T18:25:13+00:00 (296 preguntas)
 window.QUIZ = {
-  "count": 293,
-  "updated_at": "2026-11-29T15:06:34+00:00",
+  "count": 296,
+  "updated_at": "2026-11-30T18:25:13+00:00",
   "questions": [
     {
       "id": 1,
@@ -4140,6 +4140,48 @@ window.QUIZ = {
       "D": "Informar al cliente de que no se pueden dar explicaciones hasta que la Gobernanta baje personalmente a recepción a entregar las llaves.",
       "correct_letter": "B",
       "why": "A partir de las 16:00 h la situación se convierte en una incidencia. El procedimiento exige disculparse, contactar inmediatamente con Pisos para tener una previsión real, revisar habitaciones alternativas preparadas de la misma categoría e informar/hacer seguimiento al cliente sin dar tiempos inventados."
+    },
+    {
+      "id": 298,
+      "departamento": "Recep-Guadiana",
+      "categoria": "Reservas y Sistemas",
+      "submodulo": "Canales Online",
+      "nivel": "Intermedio",
+      "texto": "Según el protocolo de Booking.com en vigor, ¿cómo debe gestionarse el cobro de la tarjeta virtual (VCC) para una reserva con tarifa Early Booking Incluido (EBI)?",
+      "A": "Debe cargarse físicamente al huésped en recepción durante el check-in y utilizar la VCC únicamente de respaldo.",
+      "B": "Si faltan 7 o más días para la llegada, se programa el cobro en el PMS para 7 días antes; si faltan menos de 7 días, se cobra inmediatamente al recibirla.",
+      "C": "Se cobra siempre exactamente 1 hora tras entrar la reserva, independientemente de la antelación de la fecha de llegada.",
+      "D": "Se procesa el cargo a la VCC exclusivamente el mismo día de la llegada por la mañana, junto con las tarifas BAR.",
+      "correct_letter": "B",
+      "why": "El procedimiento de cobro VCC estipula para la tarifa EBI (7 días de cancelación): si faltan 7 o más días para la llegada, se programa en el PMS para 7 días antes; si faltan menos de 7 días, se trata como NRF cobrándose inmediatamente al recibirla."
+    },
+    {
+      "id": 299,
+      "departamento": "Recep-Guadiana",
+      "categoria": "Reservas y Sistemas",
+      "submodulo": "Canales Online",
+      "nivel": "Básico",
+      "texto": "¿Cuál es la operativa obligatoria respecto al cobro y facturación de reservas de Booking.com con tarifa de agencia (BAR / AGWEB)?",
+      "A": "Se carga a la VCC el mismo día de la llegada por la mañana (prohibido cobrar físicamente al huésped) y la factura se emite siempre por el importe bruto.",
+      "B": "Se cobra directamente al huésped en el mostrador durante el check-in y la factura se genera descontando la comisión del canal.",
+      "C": "Se carga a la VCC exactamente 1 hora después de entrar la reserva y la factura se emite a nombre de BOOKINGS EUROPE BV por el importe neto.",
+      "D": "Se preautoriza la VCC a la llegada y se efectúa el cobro definitivo en el check-out emitiendo factura solo si el cliente lo solicita expresamente.",
+      "correct_letter": "A",
+      "why": "Para BAR / AGWEB, el cargo a la VCC se realiza el mismo día de llegada por la mañana (queda prohibido cobrar al huésped físicamente en check-in) y, según los criterios de facturación, la factura siempre debe emitirse por el importe bruto."
+    },
+    {
+      "id": 300,
+      "departamento": "Recep-Guadiana",
+      "categoria": "Reservas y Sistemas",
+      "submodulo": "Canales Online",
+      "nivel": "Avanzado",
+      "texto": "Si se produce un No-Show en una reserva garantizada con VCC de Booking.com y la tarjeta virtual arroja saldo insuficiente o no es válida, ¿cuál es el procedimiento de contingencia establecido?",
+      "A": "Cargar el importe a la tarjeta personal del cliente que conste en su ficha histórica de recepción.",
+      "B": "Solicitar inmediatamente el cobro por No-Show a través de la extranet del canal para habilitar la mediación o sustitución de tarjeta.",
+      "C": "Cancelar la reserva en el PMS como exenta de gastos para no distorsionar el cierre contable del turno.",
+      "D": "Esperar al cierre mensual de Booking.com para que el intermediario abone la penalización de forma automática.",
+      "correct_letter": "B",
+      "why": "El protocolo indica que si la VCC arroja saldo insuficiente o no es válida ante un No-Show, se debe solicitar inmediatamente el cobro por No-Show directamente a través de la extranet de Booking.com para habilitar la mediación o sustitución de tarjeta."
     }
   ]
 };
