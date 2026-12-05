@@ -1,8 +1,8 @@
 // Autogenerado a partir de data/plantilla_preguntas_unica.csv
-// Actualizado: 2026-12-04T14:21:27+00:00 (311 preguntas)
+// Actualizado: 2026-12-05T15:17:49+00:00 (313 preguntas)
 window.QUIZ = {
-  "count": 311,
-  "updated_at": "2026-12-04T14:21:27+00:00",
+  "count": 313,
+  "updated_at": "2026-12-05T15:17:49+00:00",
   "questions": [
     {
       "id": 1,
@@ -4392,6 +4392,34 @@ window.QUIZ = {
       "D": "Se emite factura a Expedia por el importe bruto total y se solicita al cliente el abono de los cargos fijos.",
       "correct_letter": "B",
       "why": "El documento especifica que en la modalidad Expedia Collect (Virtual Card), se debe emitir la factura a Expedia con los datos de la agencia por el importe neto. La factura al cliente por el total bruto aplica únicamente a la modalidad Hotel Collect."
+    },
+    {
+      "id": 316,
+      "departamento": "Recepción",
+      "categoria": "Reservas y Sistemas",
+      "submodulo": "Canales Online",
+      "nivel": "Intermedio",
+      "texto": "Al tramitar la facturación de una reserva de Keytel cuyo pago corresponde a la modalidad 'Cargo a KEYTEL, S.A.', ¿cuál es el procedimiento correcto respecto al titular, importe y documentación entregada al huésped?",
+      "A": "Facturar a crédito con titular KEYTEL, S.A. por el importe NETO según bono, adjuntar el bono a la factura y no entregar factura al cliente.",
+      "B": "Facturar al cliente por el importe BRUTO en efectivo o tarjeta, entregándole su factura reglamentaria antes de su salida.",
+      "C": "Facturar a crédito a KEYTEL, S.A. por el importe BRUTO descargado del Channel Manager y facilitar una copia informativa al cliente.",
+      "D": "Facturar al cliente por el importe NETO deduciendo la comisión de agencia y solicitarle un depósito obligatorio en concepto de fianza.",
+      "correct_letter": "A",
+      "why": "En las reservas con cargo a la agencia KEYTEL, S.A., se debe facturar a crédito a nombre de KEYTEL, S.A. por el importe NETO (según la comisión reflejada en el bono), adjuntando el bono a la factura, y el cliente NO se lleva factura."
+    },
+    {
+      "id": 317,
+      "departamento": "Recepción",
+      "categoria": "Reservas y Sistemas",
+      "submodulo": "Canales Online",
+      "nivel": "Avanzado",
+      "texto": "En una reserva de Keytel que incluye paquete con SPA, ¿cuál es la instrucción operativa obligatoria para el registro de cargos y qué consecuencia tiene no aplicarla?",
+      "A": "Se debe registrar únicamente el concepto global de alojamiento; si se añade el SPA desglosado, el Channel Manager anula la reserva.",
+      "B": "Se deben usar las abreviaturas normalizadas 'HA,DE,SP' aplicando comisión en los tres puntos (...); si falta el código 'SP', la comisión no se liquidará correctamente.",
+      "C": "Se debe facturar el SPA por separado directamente al cliente a su llegada; si se incluye en el cargo de Keytel, la agencia rechaza el bono.",
+      "D": "Se deben registrar los cargos bajo los códigos 'HAB' y 'DES', derivando el cargo de SPA al software GEST-SPA para evitar descuadres en recepción.",
+      "correct_letter": "B",
+      "why": "El manual establece como instrucción obligatoria en reservas con SPA utilizar las abreviaturas normalizadas 'HA,DE,SP' y poner comisión en los tres puntos (...), advirtiendo que si falta el código 'SP', la comisión no se liquidará correctamente."
     }
   ]
 };

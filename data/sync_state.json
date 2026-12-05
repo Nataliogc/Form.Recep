@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "last_run": "2026-12-04T14:21:27+00:00",
+  "last_run": "2026-12-05T15:17:49+00:00",
   "protocols": {
     "f3c398578147": {
       "title": "Procedimiento operativo - Organización, seguimiento y resolución durante el turno de Recepción",
@@ -1244,6 +1244,16 @@
       "question_ids": [
         314,
         315
+      ]
+    },
+    "dc91c50838b5": {
+      "title": "Canal Keytel (Ambos hoteles)",
+      "section": "3.canales",
+      "updated": "2026-10-01T00:00:00Z",
+      "hash": "54c05dc813442ebb",
+      "question_ids": [
+        316,
+        317
       ]
     }
   }
