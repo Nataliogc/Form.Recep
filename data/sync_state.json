@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "last_run": "2026-12-05T15:17:49+00:00",
+  "last_run": "2026-12-06T15:21:39+00:00",
   "protocols": {
     "f3c398578147": {
       "title": "Procedimiento operativo - Organización, seguimiento y resolución durante el turno de Recepción",
@@ -1254,6 +1254,56 @@
       "question_ids": [
         316,
         317
+      ]
+    },
+    "14e89999f203": {
+      "title": "Canal Hotelbeds (Ambos hoteles)",
+      "section": "3.canales",
+      "updated": "2026-10-01T00:00:00Z",
+      "hash": "5832be7801f149c7",
+      "question_ids": [
+        318,
+        319
+      ]
+    },
+    "5b1deb18f496": {
+      "title": "Canal V.C. Inglés (Viajes Corte Inglés) (Cumbria Spa & Hotel)",
+      "section": "3.canales",
+      "updated": "2026-10-01T00:00:00Z",
+      "hash": "d1aea75fc8b46503",
+      "question_ids": [
+        320,
+        321
+      ]
+    },
+    "30eeebe07f8a": {
+      "title": "Canal W2M (World2Meet) (Ambos hoteles)",
+      "section": "3.canales",
+      "updated": "2026-10-01T00:00:00Z",
+      "hash": "7aec48a626202ad5",
+      "question_ids": [
+        322,
+        323
+      ]
+    },
+    "0b4d45efdc14": {
+      "title": "Canal Traveltino (Logitravel) (Ambos hoteles)",
+      "section": "3.canales",
+      "updated": "2026-10-01T00:00:00Z",
+      "hash": "c81a52a802ed5ea8",
+      "question_ids": [
+        324,
+        325
+      ]
+    },
+    "31ae143bd7dd": {
+      "title": "Canal HRS - GROUP (Ambos hoteles)",
+      "section": "3.canales",
+      "updated": "2026-10-01T00:00:00Z",
+      "hash": "cd3f98e753207068",
+      "question_ids": [
+        326,
+        327
       ]
     }
   }

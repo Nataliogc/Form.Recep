@@ -1,8 +1,8 @@
 // Autogenerado a partir de data/plantilla_preguntas_unica.csv
-// Actualizado: 2026-12-05T15:17:49+00:00 (313 preguntas)
+// Actualizado: 2026-12-06T15:21:39+00:00 (323 preguntas)
 window.QUIZ = {
-  "count": 313,
-  "updated_at": "2026-12-05T15:17:49+00:00",
+  "count": 323,
+  "updated_at": "2026-12-06T15:21:39+00:00",
   "questions": [
     {
       "id": 1,
@@ -4420,6 +4420,146 @@ window.QUIZ = {
       "D": "Se deben registrar los cargos bajo los códigos 'HAB' y 'DES', derivando el cargo de SPA al software GEST-SPA para evitar descuadres en recepción.",
       "correct_letter": "B",
       "why": "El manual establece como instrucción obligatoria en reservas con SPA utilizar las abreviaturas normalizadas 'HA,DE,SP' y poner comisión en los tres puntos (...), advirtiendo que si falta el código 'SP', la comisión no se liquidará correctamente."
+    },
+    {
+      "id": 318,
+      "departamento": "Recepción",
+      "categoria": "Reservas y Sistemas",
+      "submodulo": "Canales Online",
+      "nivel": "Intermedio",
+      "texto": "¿Cómo debe configurarse la garantía en el PMS para una reserva de Hotelbeds y qué requerimiento de pago/bono se le debe pedir al cliente al realizar el check-in?",
+      "A": "Se debe seleccionar 'Bono Requerido' en el PMS por motivos de mapeo, pero no se solicita bono al cliente ni se requiere depósito o preautorización por la estancia.",
+      "B": "Se debe seleccionar 'Depósito requerido' en el PMS para asegurar el cobro y solicitar obligatoriamente el bono impreso de la agencia al huésped.",
+      "C": "Se debe registrar como 'Bono Requerido' y solicitar al cliente una preautorización en tarjeta por el importe total de la estancia como garantía de crédito.",
+      "D": "Se debe modificar la garantía a 'Crédito Directo' en el PMS y solicitar al cliente la diferencia de tarifa entre el importe Neto y el PVP.",
+      "correct_letter": "A",
+      "why": "El protocolo indica que la garantía en el PMS debe seleccionarse siempre como 'Bono Requerido' por motivos de mapeo. Sin embargo, no se debe solicitar bono físico/digital al cliente ni realizar cobros/preautorizaciones por la estancia, ya que es una reserva a crédito directo con HOTELBEDS PRODUCTS S.L.U."
+    },
+    {
+      "id": 319,
+      "departamento": "Recepción",
+      "categoria": "Reservas y Sistemas",
+      "submodulo": "Canales Online",
+      "nivel": "Avanzado",
+      "texto": "Al realizar el check-out de un cliente de Hotelbeds que ha generado consumos extras (cafetería, parking), ¿cuál es el procedimiento correcto para la emisión de facturas y cobro?",
+      "A": "Se emite una única factura a nombre del cliente que incluya la estancia a tarifa PVP y los extras consumidos durante su estancia.",
+      "B": "Se emite la factura de la estancia el día de salida a nombre de HOTELBEDS por el importe NETO del PMS (sin adjuntar bono), y los extras se le cobran directamente al cliente.",
+      "C": "Se factura todo (estancia y extras) a nombre de HOTELBEDS el día de salida, adjuntando la copia del bono firmado por el cliente para la liquidación de la agencia.",
+      "D": "Se cobra al cliente el importe neto de la estancia más los extras en recepción, entregándole una factura simplificada a su nombre.",
+      "correct_letter": "B",
+      "why": "La estancia se facturará obligatoriamente a nombre de HOTELBEDS el mismo día del check-out por el importe NETO exacto del PMS (sin necesidad de bono), mientras que los consumos adicionales generados son liquidados y cobrados directamente al cliente en recepción."
+    },
+    {
+      "id": 320,
+      "departamento": "Spa",
+      "categoria": "Reservas y Sistemas",
+      "submodulo": "Canales Online",
+      "nivel": "Intermedio",
+      "texto": "Al procesar los cargos de una reserva de Keytel que incluye SPA en Cumbria Spa & Hotel, ¿cuál es el procedimiento obligatorio respecto a las abreviaturas y comisiones para su correcta liquidación?",
+      "A": "Registrar únicamente HA y DE en los cargos, imputando el servicio de SPA como un cargo extra directo al cliente sin comisión.",
+      "B": "Utilizar las abreviaturas normalizadas HA, DE, SP e indicar la comisión en los tres puntos (...), ya que si falta el código 'SP' la comisión no se liquidará correctamente.",
+      "C": "Agrupar todo el importe en la abreviatura HA y aplicar la comisión total de la agencia únicamente sobre el concepto de alojamiento.",
+      "D": "Cargar el importe total en BRUTO utilizando solo la abreviatura SP y eximir de comisión los conceptos de alojamiento y desayuno.",
+      "correct_letter": "B",
+      "why": "El manual establece expresamente el uso obligatorio de las abreviaturas normalizadas (HA, DE, SP) y exige poner la comisión en los tres puntos (...). Se advierte de que si falta el código 'SP', la comisión no se liquidará correctamente."
+    },
+    {
+      "id": 321,
+      "departamento": "Spa",
+      "categoria": "Reservas y Sistemas",
+      "submodulo": "Canales Online",
+      "nivel": "Avanzado",
+      "texto": "Cuando se gestiona una reserva con pago a crédito a KEYTEL, S.A. en Cumbria Spa & Hotel, ¿qué protocolo debe seguir la recepción respecto a depósitos, importe facturado y entrega de factura?",
+      "A": "Solicitar un depósito obligatorio al cliente en el check-in, facturar el importe NETO a KEYTEL, S.A. y entregar la factura al cliente al realizar el check-out.",
+      "B": "Nunca poner depósito requerido (la garantía es el bono), facturar a crédito a KEYTEL, S.A. por el importe NETO adjuntando el bono, y NO entregar factura al cliente.",
+      "C": "Cobrar directamente al cliente el importe BRUTO en recepción, emitir la factura a su nombre y remitir posteriormente una copia del bono a Keytel.",
+      "D": "Exigir tarjeta de crédito como depósito de garantía, facturar a KEYTEL, S.A. por el importe BRUTO y adjuntar el justificante del TPV a la factura.",
+      "correct_letter": "B",
+      "why": "Al ser reservas a crédito nunca se exige depósito al cliente ya que la garantía es el bono (impreso y archivado). La facturación se realiza a crédito a KEYTEL, S.A. por el importe NETO adjuntando el bono, y el cliente no se lleva factura."
+    },
+    {
+      "id": 322,
+      "departamento": "Recepción",
+      "categoria": "Reservas y Sistemas",
+      "submodulo": "Canales Online",
+      "nivel": "Intermedio",
+      "texto": "En las reservas procedentes del canal World2Meet (W2M), ¿cuál es el protocolo obligatorio respecto al cobro de la estancia y la emisión de facturas?",
+      "A": "Se debe solicitar una preautorización por el importe de la estancia al check-in y entregar la factura a nombre del cliente al check-out.",
+      "B": "Se cobra la estancia directamente al cliente en recepción aplicando la tarifa neta y emitiendo factura a nombre del huésped.",
+      "C": "Nunca se pide depósito ni preautorización por la estancia al cliente; la factura se emite a nombre de WORLD2MEET el día de salida adjuntando el bono original y el cliente solo recibe el comprobante de sus consumos extras.",
+      "D": "Se exige el pago por anticipado a la agencia antes de la llegada y se le entrega al cliente la factura original con el desglose de la tarifa neta.",
+      "correct_letter": "C",
+      "why": "Al ser reservas a crédito gestionadas en neto, no se solicita nunca depósito ni preautorización por la estancia al cliente. El día de salida se emite la factura a nombre de WORLD2MEET adjuntando obligatoriamente el bono original, y el huésped únicamente se lleva la factura o ticket de sus consumos extras."
+    },
+    {
+      "id": 323,
+      "departamento": "Recepción",
+      "categoria": "Reservas y Sistemas",
+      "submodulo": "Canales Online",
+      "nivel": "Básico",
+      "texto": "Al recibir una reserva del canal W2M (World2Meet) en recepción, ¿qué acción es obligatoria realizar de forma inmediata para garantizar el posterior cobro a la agencia?",
+      "A": "Solicitar al cliente por teléfono una tarjeta de crédito como garantía de la reserva antes de su llegada.",
+      "B": "Imprimir y archivar inmediatamente el bono recibido por correo electrónico, ya que es el único documento de garantía para la facturación.",
+      "C": "Cambiar la configuración del PMS de tarifa NETO a PVP para poder cobrar al cliente durante el check-in.",
+      "D": "Realizar una preautorización en el datáfono por el importe total estimado de la estancia y extras.",
+      "correct_letter": "B",
+      "why": "Las reservas de W2M se gestionan a crédito y en neto. Al no solicitarse depósito al cliente, el riesgo es no disponer del bono para cobrar a la agencia tras el check-out, por lo que imprimir y archivar inmediatamente el bono enviado por email es el paso obligatorio para garantizar el crédito."
+    },
+    {
+      "id": 324,
+      "departamento": "Recepción",
+      "categoria": "Reservas y Sistemas",
+      "submodulo": "Canales Online",
+      "nivel": "Intermedio",
+      "texto": "Al gestionar la llegada y facturación de una reserva proveniente de Traveltino (Logitravel), ¿cuál es el procedimiento operativo correcto respecto a la garantía, cobro y emisión de factura?",
+      "A": "La reserva descarga en Neto; se exige depósito previo al cliente en check-in y se le entrega la factura de estancia a su salida.",
+      "B": "La reserva descarga en Bruto; debe configurarse a Crédito (nunca 'Depósito requerido'), verificar el bono obligatorio, cobrar solo extras al cliente y emitir la factura a nombre de TRAVELTINO el día de salida adjuntando el bono.",
+      "C": "La reserva descarga en Bruto; se cobra la estancia en importe Neto al cliente en check-in aplicando el 19% de descuento y se emite factura a su nombre.",
+      "D": "La reserva descarga en Neto; se emite factura a nombre del cliente el día de llegada y se cobra el importe completo en recepción registrando la comisión a posteriori.",
+      "correct_letter": "B",
+      "why": "Las reservas de Traveltino descargan en el PMS en importe Bruto pero se liquidan en Neto tras descontar la comisión del 19%. Al ser siempre a Crédito, no debe ponerse nunca 'Depósito requerido' ni cobrar la estancia al huésped (solo los extras). Al check-out, la factura de la estancia se emite a nombre de TRAVELTINO con fecha del día de salida y adjuntando el bono obligatoriamente; el cliente no se lleva factura de la estancia."
+    },
+    {
+      "id": 325,
+      "departamento": "Recepción",
+      "categoria": "Reservas y Sistemas",
+      "submodulo": "Canales Online",
+      "nivel": "Intermedio",
+      "texto": "Durante el Check-in de una reserva de Traveltino (Logitravel), la recepción comprueba que el bono de la reserva no está adjunto ni en el correo. ¿Cómo se debe actuar según la guía operativa?",
+      "A": "Cobrar directamente la estancia al cliente en recepción como depósito de garantía hasta recibir respuesta de la agencia.",
+      "B": "Llamar de inmediato a la agencia para solicitar el bono, ya que sin bono no hay garantía de crédito, además de solicitar el teléfono al cliente y revisar observaciones.",
+      "C": "Cambiar la garantía de la reserva en el PMS a 'Depósito requerido' y permitir la entrada del cliente sin realizar gestiones adicionales.",
+      "D": "Cancelar la reserva en el Channel Manager por falta de garantía y solicitar al cliente que vuelva a realizar la reserva.",
+      "correct_letter": "B",
+      "why": "El bono de reserva es imprescindible en reservas de Traveltino para garantizar el crédito. Si no se encuentra en el correo, la instrucción operativa ordena llamar de inmediato a la agencia para reclamarlo. Asimismo, en el protocolo de entrada se debe verificar el nombre del cliente, solicitar su teléfono y revisar observaciones especiales."
+    },
+    {
+      "id": 326,
+      "departamento": "Recepción",
+      "categoria": "Reservas y Sistemas",
+      "submodulo": "Canales Online",
+      "nivel": "Intermedio",
+      "texto": "Al recibir una reserva del canal HRS - GROUP descargada en el PMS, ¿cuál es el paso obligatorio que se debe realizar antes de proceder con la facturación o el cobro?",
+      "A": "Cobrar directamente al cliente en recepción el importe bruto descargado en el PMS.",
+      "B": "Acceder a la intranet de HRS para comprobar el tipo de pago real (Pago Directo, Tarjeta Virtual VCC o Bono de Agencia).",
+      "C": "Emitir la factura automáticamente a nombre de HRS - GROUP al ser el intermediario del canal.",
+      "D": "Solicitar al cliente que abone el importe neto directamente en el check-in.",
+      "correct_letter": "B",
+      "why": "Según la guía operativa de HRS - GROUP, el nombre del canal suele ser una fachada y la reserva descarga siempre en bruto. Es obligatorio acceder a la intranet de HRS para identificar al pagador real y el tipo de pago (Directo, VCC o Bono)."
+    },
+    {
+      "id": 327,
+      "departamento": "Recepción",
+      "categoria": "Reservas y Sistemas",
+      "submodulo": "Canales Online",
+      "nivel": "Intermedio",
+      "texto": "Si al consultar la intranet de HRS se comprueba que el tipo de pago es mediante Tarjeta Virtual (HRS Collect), ¿a nombre de quién se factura y qué se le entrega al cliente en el check-out?",
+      "A": "Se factura a nombre de HRS, cobrando el día autorizado, y el cliente no se lleva factura del alojamiento (solo de sus extras si los hubiera).",
+      "B": "Se factura a nombre del cliente final, cobrando en recepción durante el check-in, y se le entrega la factura original.",
+      "C": "Se factura a la agencia pagadora final (ej. AMEX) y se entrega una copia de la factura al cliente al marchar.",
+      "D": "Se factura a HRS - GROUP en el momento del check-in y se entrega al cliente un bono justificante de alojamiento.",
+      "correct_letter": "A",
+      "why": "En la modalidad de Tarjeta Virtual (HRS Collect), la factura se emite a nombre de HRS y se cobra el día autorizado. El cliente no se lleva factura del alojamiento, marchándose solo con la factura de sus consumos extras si los tuviera."
     }
   ]
 };
