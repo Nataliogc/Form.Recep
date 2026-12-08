@@ -1,8 +1,8 @@
 // Autogenerado a partir de data/plantilla_preguntas_unica.csv
-// Actualizado: 2026-12-07T18:28:43+00:00 (323 preguntas)
+// Actualizado: 2026-12-08T17:42:45+00:00 (323 preguntas)
 window.QUIZ = {
   "count": 323,
-  "updated_at": "2026-12-07T18:28:43+00:00",
+  "updated_at": "2026-12-08T17:42:45+00:00",
   "questions": [
     {
       "id": 1,
