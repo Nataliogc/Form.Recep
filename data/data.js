@@ -1,8 +1,8 @@
 // Autogenerado a partir de data/plantilla_preguntas_unica.csv
-// Actualizado: 2026-12-08T17:42:45+00:00 (323 preguntas)
+// Actualizado: 2026-12-09T20:02:41+00:00 (333 preguntas)
 window.QUIZ = {
-  "count": 323,
-  "updated_at": "2026-12-08T17:42:45+00:00",
+  "count": 333,
+  "updated_at": "2026-12-09T20:02:41+00:00",
   "questions": [
     {
       "id": 1,
@@ -4560,6 +4560,146 @@ window.QUIZ = {
       "D": "Se factura a HRS - GROUP en el momento del check-in y se entrega al cliente un bono justificante de alojamiento.",
       "correct_letter": "A",
       "why": "En la modalidad de Tarjeta Virtual (HRS Collect), la factura se emite a nombre de HRS y se cobra el día autorizado. El cliente no se lleva factura del alojamiento, marchándose solo con la factura de sus consumos extras si los tuviera."
+    },
+    {
+      "id": 328,
+      "departamento": "Recepción",
+      "categoria": "Reservas y Sistemas",
+      "submodulo": "Canales Online",
+      "nivel": "Intermedio",
+      "texto": "Al procesar una reserva de Weekendesk integrada desde Siteminder, ¿por qué es obligatorio revisar el email de confirmación y no confiarse únicamente de la descarga automática en el PMS?",
+      "A": "Porque Siteminder descarga la reserva en Neto y la recepción debe recalcular manualmente el IVA correspondiente al canal.",
+      "B": "Porque la reserva descarga en Bruto pero el PMS suele volcar 'solo alojamiento', siendo necesario corregir el régimen e ingresar el desglose diario exacto de servicios para sumar el total del bono.",
+      "C": "Porque el PMS requiere que se cargue manualmente el bono regalo en la pasarela de pagos antes de poder asignar la habitación.",
+      "D": "Porque el canal no transmite el nombre del titular y debe extraerse únicamente del correo de confirmación enviado por la agencia.",
+      "correct_letter": "B",
+      "why": "El documento especifica que la descarga es en BRUTO y que es vital revisar el correo de confirmación porque el PMS no siempre entiende los paquetes complejos y suele volcar únicamente 'solo alojamiento'. Es necesario corregir el régimen y aplicar la regla del desglose diario para que la suma cuadre exactamente con el total del bono."
+    },
+    {
+      "id": 329,
+      "departamento": "Recepción",
+      "categoria": "Reservas y Sistemas",
+      "submodulo": "Canales Online",
+      "nivel": "Intermedio",
+      "texto": "¿Cuál es el procedimiento correcto de facturación y cobro en el momento del Check-in para un cliente que se aloja con reserva de Weekendesk?",
+      "A": "Se le solicita una preautorización por el valor total de la estancia y se le entrega la factura proforma al cliente.",
+      "B": "Se emite la factura a crédito a nombre del cliente en la entrada, se grapa al bono para archivo, no se le entrega la factura de la estancia al cliente y solo se le cobran los servicios extras.",
+      "C": "Se cobra la estancia completa al cliente en recepción y se le adjunta la factura física al bono para que solicite la devolución a Weekendesk.",
+      "D": "Se le entrega al cliente la factura definitiva de la estancia en el check-in y se deja la cuenta abierta a crédito sin vincular el bono físico.",
+      "correct_letter": "B",
+      "why": "El protocolo indica que la factura se anticipa y se emite en el check-in a crédito a nombre del cliente, se grapa físicamente al bono para archivo y NO se le entrega al cliente. Jamás se le cobra la estancia al cliente (el bono es su pago) y solo se le cobran los extras."
+    },
+    {
+      "id": 330,
+      "departamento": "Spa",
+      "categoria": "Reservas y Sistemas",
+      "submodulo": "Canales Online",
+      "nivel": "Intermedio",
+      "texto": "Un cliente llama por teléfono para realizar una reserva utilizando un bono cofre de Wonderbox. Dado que este canal no tiene conectividad, ¿cuál es el procedimiento correcto para registrar y garantizar la reserva en el PMS?",
+      "A": "Buscar el localizador en el Log Channel, volcar la reserva al PMS y solicitar el bono impreso a la llegada sin requerir tarjeta de garantía.",
+      "B": "Crear la reserva manualmente en el PMS introduciendo datos completos, número de bono, marca, régimen exacto, validar el bono en la intranet y solicitar tarjeta de garantía.",
+      "C": "Crear la reserva manualmente en el PMS aplicando el botón 'Depósito requerido' por el importe total de la estancia para asegurar el cobro.",
+      "D": "Registrar la reserva de forma manual en el PMS y emitir inmediatamente una factura proforma para enviarla al cliente por correo electrónico.",
+      "correct_letter": "B",
+      "why": "Wonderbox no tiene conectividad ni aparece en Log Channel. Es obligatorio crear la reserva manualmente en el PMS indicando nombre, teléfono, número de bono, marca específica (ej. Vivabox) y régimen exacto, validando el bono en la intranet y solicitando siempre una tarjeta como garantía. Además, el texto especifica no poner nunca 'Depósito requerido' por el importe de la habitación."
+    },
+    {
+      "id": 331,
+      "departamento": "Spa",
+      "categoria": "Reservas y Sistemas",
+      "submodulo": "Canales Online",
+      "nivel": "Avanzado",
+      "texto": "Si un cliente con una reserva de Wonderbox realiza una cancelación fuera de plazo (menos de 72 horas) o no se presenta en el hotel (No-Show), ¿qué acción debe realizar la recepción para poder cobrar la estancia?",
+      "A": "Cargar la penalización directamente en la tarjeta de crédito que se solicitó como garantía durante la toma de datos de la reserva.",
+      "B": "Marcar el bono como CONSUMIDO en la intranet de la agencia para poder tramitar el cobro de la estancia.",
+      "C": "Solicitar a Administración que tramite una factura de rectificación y cobro por transferencia directa a la sede de Wonderbox.",
+      "D": "Anular la reserva en el PMS sin realizar ningún cambio en la intranet, ya que las reservas de cofre no admiten cobro por cancelación tardía.",
+      "correct_letter": "B",
+      "why": "Los cofres de Wonderbox tienen cancelación gratuita hasta 72 horas antes. En caso de cancelación tardía o No-Show, el procedimiento operativo exige marcar el bono como CONSUMIDO en la intranet de la agencia para poder cobrar la estancia."
+    },
+    {
+      "id": 332,
+      "departamento": "Spa",
+      "categoria": "Reservas y Sistemas",
+      "submodulo": "Canales Online",
+      "nivel": "Intermedio",
+      "texto": "Durante el Check-in de un cliente que acude con un bono de Wonderbox, ¿cómo debe proceder la recepción respecto a la facturación y la entrega de documentos?",
+      "A": "Emitir la factura a crédito a nombre del cliente en el check-in, graparla físicamente al bono anotando su número, cobrar solo los extras no incluidos y NO entregar dicha factura al cliente.",
+      "B": "Entregar la factura original al cliente al hacer el check-in indicando el importe total cubierto por el cofre y cobrar los consumos no incluidos al check-out.",
+      "C": "Esperar a la salida del cliente para emitir la factura a nombre de Wonderbox y enviársela por correo electrónico adjuntando los extras consumidos.",
+      "D": "Registrar el pago como depósito previo en la cuenta de la habitación y entregar al cliente un recibo de caja junto con el desglose de los extras.",
+      "correct_letter": "A",
+      "why": "El protocolo indica que la factura se anticipa y se emite al check-in a crédito a nombre del cliente. Debe graparse la factura física al bono anotando el número del bono para Administración, cobrando al cliente únicamente los consumos extras no incluidos. El cliente NO se lleva esta factura."
+    },
+    {
+      "id": 333,
+      "departamento": "Recepción",
+      "categoria": "Reservas y Sistemas",
+      "submodulo": "Canales Online",
+      "nivel": "Intermedio",
+      "texto": "Durante el check-in de un cliente con un bono de EgoExperiencias, ¿cuál es el procedimiento obligatorio de facturación y entrega de documentación según el manual?",
+      "A": "Emitir la factura a crédito a nombre del cliente al llegar, grapar la factura física al bono anotando el número de bono, cobrar solo extras no incluidos y NO entregar la factura al cliente.",
+      "B": "Emitir factura simplificada al cliente en el check-in, cobrar la estancia con la tarjeta de garantía y entregarle la factura física original al cliente.",
+      "C": "Facturar al check-out a nombre de EgoExperiencias, entregar una copia de la factura al cliente y enviar el bono escaneado a dirección.",
+      "D": "Emitir una factura con 'Depósito requerido' por el valor nominal de la habitación, entregar factura al cliente y cobrar los servicios no incluidos.",
+      "correct_letter": "A",
+      "why": "El protocolo indica que la factura se anticipa y se emite a crédito a nombre del cliente al llegar, grapando la factura física al bono (anotando el número de bono). Solo se cobran al cliente los servicios no incluidos y el cliente NO se lleva la factura."
+    },
+    {
+      "id": 334,
+      "departamento": "Recepción",
+      "categoria": "Reservas y Sistemas",
+      "submodulo": "Canales Online",
+      "nivel": "Avanzado",
+      "texto": "Si un cliente con reserva manual de EgoExperiencias realiza un No-Show (no se presenta), ¿qué procedimiento operativo exacto se debe aplicar?",
+      "A": "Cobrar el importe de la primera noche en la tarjeta de garantía y marcar la reserva como cancelada con gastos en el PMS.",
+      "B": "Marcar el bono como CONSUMIDO en la intranet de Wonderbox para asegurar el cobro y evitar indicar 'Depósito requerido' por el importe de la habitación.",
+      "C": "Solicitar a recepción de Turno de Noche que tramite el cobro del bono mediante TPV Virtual y poner el estado en 'Pendiente de cobro'.",
+      "D": "Buscar el localizador en Log Channel para registrar la penalización por cancelación fuera de plazo y emitir factura a crédito.",
+      "correct_letter": "B",
+      "why": "En caso de No-Show, el bono debe marcarse como CONSUMIDO en la intranet de Wonderbox para asegurar el cobro. Además, el texto recuerda la norma sagrada de nunca poner 'Depósito requerido' por el importe de la habitación."
+    },
+    {
+      "id": 335,
+      "departamento": "Recepción",
+      "categoria": "Reservas y Sistemas",
+      "submodulo": "Canales Online",
+      "nivel": "Intermedio",
+      "texto": "¿Cómo entra una reserva de EgoExperiencias y en qué plataforma se debe realizar la verificación y validación del bono?",
+      "A": "Entra automáticamente por Log Channel y se valida en la intranet propia de EgoExperiencias pulsando 'Confirmar Reserva'.",
+      "B": "Entra por teléfono/manual (no tiene conectividad en Log Channel), se verifica/valida en la intranet de Wonderbox y en el PMS se pulsa 'Asume Crédito'.",
+      "C": "Entra vía e-mail automático del channel manager, se valida en la extranet de Sercotel y se registra como pago con tarjeta de crédito.",
+      "D": "Entra por teléfono, se valida en la plataforma de El Tenedor/TheFork y se pulsa 'Depósito Requerido' en el PMS.",
+      "correct_letter": "B",
+      "why": "EgoExperiencias NO tiene conectividad en Log Channel (la reserva entra por teléfono/manual). La verificación y validación se realiza en la intranet de Wonderbox y en el PMS se debe pulsar el botón 'Asume Crédito' para registrar correctamente el bono como pago."
+    },
+    {
+      "id": 336,
+      "departamento": "Recepción",
+      "categoria": "Bonos Spa",
+      "submodulo": "Bonos Regalo",
+      "nivel": "Intermedio",
+      "texto": "Al procesar una reserva del canal manual 'Bono Cumbria Bienestar' en el PMS y durante el check-in, ¿cuál es el procedimiento obligatorio respecto al alta, observaciones y garantía?",
+      "A": "Se debe seleccionar 'Bono Cumbria Bienestar' en Intermediario, escribir 'Bono Cumbria Bienestar – Servicios incluidos: [detallar]' en observaciones, anotar manualmente el número de bono en la ficha de check-in y solicitar tarjeta de crédito como garantía.",
+      "B": "Se debe seleccionar 'Venta Directa Spa' en Intermediario, indicar en observaciones únicamente la fecha de llegada y omitir la solicitud de tarjeta de crédito al estar la estancia previa cubierta.",
+      "C": "Se debe dejar el campo Intermediario en blanco, adjuntar la copia digitalizada del bono en el PMS y cobrar una fianza fija de 50 € en efectivo al cliente.",
+      "D": "Se debe seleccionar 'Bono Cumbria Bienestar' en el campo Agencia, no hacer anotaciones en el PMS y exigir que el cliente pague los servicios del Spa en la recepción del hotel.",
+      "correct_letter": "A",
+      "why": "El protocolo especifica seleccionar 'Bono Cumbria Bienestar' en el campo Intermediario, registrar en observaciones 'Bono Cumbria Bienestar – Servicios incluidos: [detallar]', comprobar y anotar manualmente el número de bono en la ficha de check-in, y pedir siempre tarjeta de crédito como garantía de respaldo."
+    },
+    {
+      "id": 337,
+      "departamento": "Recepción",
+      "categoria": "Bonos Spa",
+      "submodulo": "Bonos Regalo",
+      "nivel": "Intermedio",
+      "texto": "¿Cómo se debe gestionar el protocolo económico y la facturación de una estancia con 'Bono Cumbria Bienestar'?",
+      "A": "Emitir factura ordinaria por el importe total bruto del bono el día de llegada y cobrar la totalidad en el check-out.",
+      "B": "Emitir factura a crédito por un importe total de 0 € el día de la llegada liquidando la estancia contra el crédito del bono, cobrar aparte los consumos extras y entregar factura al cliente solo por dichos extras.",
+      "C": "No generar ninguna factura en el PMS por tratarse de un bono manual sin conectividad y cobrar los extras directamente en el Spa.",
+      "D": "Emitir factura por el importe total del paquete para que el cliente la presente como justificante impreso a la entrada del circuito del Spa.",
+      "correct_letter": "B",
+      "why": "El protocolo económico exige emitir una factura a crédito por 0 € el día de llegada liquidando el importe de la estancia contra el crédito del bono, cobrando al cliente únicamente los consumos extras (cafetería, parking, etc.) y entregándole factura solo de dichos extras."
     }
   ]
 };

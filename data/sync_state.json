@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "last_run": "2026-12-08T17:42:45+00:00",
+  "last_run": "2026-12-09T20:02:41+00:00",
   "protocols": {
     "f3c398578147": {
       "title": "Procedimiento operativo - Organización, seguimiento y resolución durante el turno de Recepción",
@@ -1304,6 +1304,48 @@
       "question_ids": [
         326,
         327
+      ]
+    },
+    "ab8b3d8d730b": {
+      "title": "Canal Weekendesk (Ambos hoteles)",
+      "section": "3.canales",
+      "updated": "2026-10-01T00:00:00Z",
+      "hash": "014a2108acd19d97",
+      "question_ids": [
+        328,
+        329
+      ]
+    },
+    "87fe3ff7d7b4": {
+      "title": "Canal Wonderbox (Ambos hoteles)",
+      "section": "3.canales",
+      "updated": "2026-10-01T00:00:00Z",
+      "hash": "841b1534837f6b86",
+      "question_ids": [
+        330,
+        331,
+        332
+      ]
+    },
+    "922f69dfc595": {
+      "title": "Canal EgoExperiencias (Ambos hoteles)",
+      "section": "3.canales",
+      "updated": "2026-10-01T00:00:00Z",
+      "hash": "ac2409d09bcce263",
+      "question_ids": [
+        333,
+        334,
+        335
+      ]
+    },
+    "edff3647f27e": {
+      "title": "Canal Bono Cumbria Bienestar (Ambos hoteles)",
+      "section": "3.canales",
+      "updated": "2026-10-01T00:00:00Z",
+      "hash": "65df58cd728b6814",
+      "question_ids": [
+        336,
+        337
       ]
     }
   }
