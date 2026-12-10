@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "last_run": "2026-12-09T20:02:41+00:00",
+  "last_run": "2026-12-10T22:02:00+00:00",
   "protocols": {
     "f3c398578147": {
       "title": "Procedimiento operativo - Organización, seguimiento y resolución durante el turno de Recepción",
@@ -1346,6 +1346,50 @@
       "question_ids": [
         336,
         337
+      ]
+    },
+    "f2903330fd6c": {
+      "title": "Canal Smartbox (Ambos hoteles)",
+      "section": "3.canales",
+      "updated": "2026-10-01T00:00:00Z",
+      "hash": "d437d08e100987c4",
+      "question_ids": [
+        338,
+        339,
+        340
+      ]
+    },
+    "828646efac02": {
+      "title": "Procedimiento general para la emisión, registro y utilización de bonos excepcionales",
+      "section": "2.3.4",
+      "updated": "2026-07-01T22:18:08.850Z",
+      "hash": "dc9ccc1f9a9cb5bc",
+      "question_ids": [
+        341,
+        342,
+        343
+      ]
+    },
+    "f41f67f06d53": {
+      "title": "Rev. Rvas. RoomCloud- Cumbria",
+      "section": "3.2.1.1",
+      "updated": "2026-06-18T04:36:50.065Z",
+      "hash": "15da887b1cc9e6da",
+      "question_ids": [
+        344,
+        345,
+        346
+      ]
+    },
+    "7dfcdb90ca55": {
+      "title": "📋 Revisión y control de reservas",
+      "section": "3.2.1",
+      "updated": "2026-06-18T01:56:22.572Z",
+      "hash": "b9e6c50f76bb1363",
+      "question_ids": [
+        347,
+        348,
+        349
       ]
     }
   }
