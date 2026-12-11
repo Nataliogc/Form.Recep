@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "last_run": "2026-12-10T22:02:00+00:00",
+  "last_run": "2026-12-11T22:55:04+00:00",
   "protocols": {
     "f3c398578147": {
       "title": "Procedimiento operativo - Organización, seguimiento y resolución durante el turno de Recepción",
@@ -1390,6 +1390,37 @@
         347,
         348,
         349
+      ]
+    },
+    "5511d1330e35": {
+      "title": "👋 Bienvenida y Adaptación para Nuevas Incorporaciones",
+      "section": "1.5",
+      "updated": "2026-06-05T20:07:14.314Z",
+      "hash": "b55453e8bae6f102",
+      "question_ids": [],
+      "skipped_non_operational": true
+    },
+    "af8cc866126d": {
+      "title": "🌅 Turno de Mañana Recepción",
+      "section": "1.2",
+      "updated": "2026-06-05T20:06:11.147Z",
+      "hash": "500c09e3e42ac2e1",
+      "question_ids": [
+        350,
+        351,
+        352,
+        353
+      ]
+    },
+    "7f02eb4e9ab6": {
+      "title": "🌙 Turno de Noche Recepción",
+      "section": "1.4",
+      "updated": "2026-06-05T20:05:25.606Z",
+      "hash": "a6626cfe467b184a",
+      "question_ids": [
+        354,
+        355,
+        356
       ]
     }
   }

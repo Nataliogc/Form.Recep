@@ -1,8 +1,8 @@
 // Autogenerado a partir de data/plantilla_preguntas_unica.csv
-// Actualizado: 2026-12-10T22:02:00+00:00 (345 preguntas)
+// Actualizado: 2026-12-11T22:55:04+00:00 (352 preguntas)
 window.QUIZ = {
-  "count": 345,
-  "updated_at": "2026-12-10T22:02:00+00:00",
+  "count": 352,
+  "updated_at": "2026-12-11T22:55:04+00:00",
   "questions": [
     {
       "id": 1,
@@ -4868,6 +4868,106 @@ window.QUIZ = {
       "D": "Cobrar un recargo fijo de gestión administrativa y mantener la habitación bloqueada durante 24 horas adicionales.",
       "correct_letter": "B",
       "why": "Según la tabla de políticas del documento, ante un No-Show de reservas de 'Agencias' corresponde: 'Cargar 1ª noche y avisar a la agencia'."
+    },
+    {
+      "id": 350,
+      "departamento": "Recepción",
+      "categoria": "Turnos y Personal",
+      "submodulo": "Turno de Mañana",
+      "nivel": "Básico",
+      "texto": "Al inicio del turno de mañana, tras revisar la agenda de novedades e incidencias, ¿cuáles son los listados de seguridad que se deben generar e imprimir obligatoriamente según el manual?",
+      "A": "Listado de reservas del día (solo activas), Situación de habitaciones (todos los estados) y Listado salidas/entradas (salidas/hab).",
+      "B": "Previsión de ocupación mensual, Listado de créditos pendientes y Rack físico de asignación por plantas.",
+      "C": "Informe de producción de gobernanta, Listado R2 de reservas fuera de release y Balance de tarjetas bancarias.",
+      "D": "Listado de huéspedes con pensión de MesaChef, Parte de averías de mantenimiento y Listado de clientes VIP.",
+      "correct_letter": "A",
+      "why": "El manual establece explícitamente en la preparación del turno de mañana la impresión de tres listados de seguridad: 'Listado de reservas del día (solo activas)', 'Situación de habitaciones (todos los estados)' y 'Listado salidas/entradas (salidas/hab)'."
+    },
+    {
+      "id": 351,
+      "departamento": "Recepción",
+      "categoria": "Flujo de Recepción",
+      "submodulo": "El Ciclo del Huésped",
+      "nivel": "Intermedio",
+      "texto": "Si el personal de limpieza comunica a recepción que no puede atender todo el hotel y necesita dejar habitaciones bloqueadas, ¿cuál es el procedimiento operativo a seguir?",
+      "A": "Bloquearlas inmediatamente en el PMS por iniciativa propia para evitar que entren reservas y colapse el departamento.",
+      "B": "Avisar a dirección para que tomen la decisión y solo proceder a bloquearlas en el PMS si se está autorizado.",
+      "C": "Reasignar las entradas a otras categorías superiores y dejar las habitaciones pendientes para el turno de tarde.",
+      "D": "Autorizar al equipo de pisos a hacer horas extra y mantener las habitaciones a la venta en el Channel Manager.",
+      "correct_letter": "B",
+      "why": "Según el protocolo de coordinación con Housekeeping: 'Si el personal de limpieza te comunica que no puede atender todo el hotel y deben dejar habitaciones bloqueadas, es importante avisar a dirección para que tomen la decisión. Solo si estás autorizado, bloquea las habitaciones en el sistema de gestión del hotel (PMS) para evitar un exceso de reservas (overbooking)'."
+    },
+    {
+      "id": 352,
+      "departamento": "Recepción",
+      "categoria": "Turnos y Personal",
+      "submodulo": "Turno de Mañana",
+      "nivel": "Intermedio",
+      "texto": "Al comunicar el parte diario al departamento de mantenimiento, ¿qué orden de prioridad debe establecer recepción para la resolución de averías?",
+      "A": "Las habitaciones de salida (check-out) son la máxima prioridad para asegurar el check-in temprano de los nuevos huéspedes.",
+      "B": "Las averías en zonas comunes y cafetería se deben solucionar antes que cualquier habitación para cuidar la imagen del hotel.",
+      "C": "La máxima prioridad son los bloqueos de habitaciones, y dentro de ellos, lo primero a reparar son las averías en habitaciones ocupadas.",
+      "D": "Las habitaciones vacías bloqueadas van primero para devolverlas al inventario antes de intervenir en habitaciones con clientes dentro.",
+      "correct_letter": "C",
+      "why": "El manual especifica que la máxima prioridad deben ser los bloqueos de habitaciones para permitir liberarlas, y dentro de esta prioridad, lo primero que se debe realizar son las averías de las habitaciones ocupadas."
+    },
+    {
+      "id": 353,
+      "departamento": "Recepción",
+      "categoria": "Turnos y Personal",
+      "submodulo": "Turno de Mañana",
+      "nivel": "Intermedio",
+      "texto": "En el cierre del turno de mañana y relevo (15:00), ¿qué directrices marca el manual sobre el dinero de caja y el mantenimiento de la agenda de novedades?",
+      "A": "Está prohibido coger dinero de caja incluso dejando un vale, y en la agenda se debe eliminar o archivar lo pasado con un plazo de 1 semana.",
+      "B": "Se puede coger dinero de caja para compras menores siempre que se adjunte vale firmado, archivando la agenda mensualmente.",
+      "C": "Si existe descuadre en caja, se traspasa la incidencia en el relevo verbal a la tarde sin necesidad de investigar hasta el turno de noche.",
+      "D": "La agenda no debe borrarse bajo ningún concepto durante el año en curso y la caja solo se cuadra al final de la jornada completa (noche).",
+      "correct_letter": "A",
+      "why": "El protocolo de cierre de turno exige: 'No marchar sin cuadre; investigar discrepancias', 'Prohibido coger dinero de caja ni dejando vale' y mantener la 'Agenda Limpia: Eliminar o archivar todo lo pasado (plazo 1 semana)'."
+    },
+    {
+      "id": 354,
+      "departamento": "Recepción",
+      "categoria": "Turnos y Personal",
+      "submodulo": "Turno de Noche",
+      "nivel": "Básico",
+      "texto": "Durante la Fase 2 (después del cierre), ¿cuál es el procedimiento exacto establecido para generar el listado del departamento de Gobernanta?",
+      "A": "Imprimir el Listado de Situación seleccionando la opción 'Listado Ancho', desde la habitación 0 hasta la última y sin aplicar filtros.",
+      "B": "Generar el informe de salidas previstas y habitaciones bloqueadas filtrando solo las plantas activas.",
+      "C": "Imprimir el Listado Reducido de camareras ordenado exclusivamente por tipo de régimen y salidas del día.",
+      "D": "Exportar al sistema de pisos el listado de habitaciones sucias y no molestar omitiendo las habitaciones vacías.",
+      "correct_letter": "A",
+      "why": "El manual especifica textualmente para Gobernanta: 'Imprimir Listado de Situación (Opción: Listado Ancho) desde hab 0 a última sin filtros' para garantizar que el equipo de pisos reciba el inventario completo y fidedigno."
+    },
+    {
+      "id": 355,
+      "departamento": "Recepción",
+      "categoria": "Turnos y Personal",
+      "submodulo": "Turno de Noche",
+      "nivel": "Intermedio",
+      "texto": "En la Fase 1 (antes del cierre administrativo), ¿qué procedimiento debe seguir el recepcionista de noche respecto a las reservas pendientes que no se han presentado (No Show)?",
+      "A": "Dejarlas pendientes para que el turno de mañana verifique telefónicamente con el cliente antes de cobrar.",
+      "B": "Comprobar la documentación y condiciones en Channel/Web, cargar los No Show antes del cierre según política y notificar en la extranet si procede.",
+      "C": "Cancelar las reservas en el PMS marcando exención de penalización para liberar el rack antes de medianoche.",
+      "D": "Facturar automáticamente la primera noche como cargo de cortesía y traspasar el saldo a créditos pendientes.",
+      "correct_letter": "B",
+      "why": "El protocolo indica expresamente comprobar documentación en Channel/WEB (condiciones, release, garantía), cargar los No Shows antes del cierre según la política de tarifa y, si es necesario, reportarlo en la extranet de la OTA correspondiente."
+    },
+    {
+      "id": 356,
+      "departamento": "Recepción",
+      "categoria": "Turnos y Personal",
+      "submodulo": "Turno de Noche",
+      "nivel": "Intermedio",
+      "texto": "En el marco de la auditoría y cumplimiento legal nocturno, ¿cuál es el requisito horario y de supervisión fijado para MR-HOSPE?",
+      "A": "Generar el fichero de partes de viajeros y enviarlo por correo electrónico antes de las 07:00 AM.",
+      "B": "Validar manualmente las firmas de los partes de viajeros físicos antes de las 02:00 AM.",
+      "C": "Confirmar la sincronización legal de MR-HOSPE sin errores antes de las 04:00 AM.",
+      "D": "Bloquear la recepción de check-ins en el PMS para permitir la subida automática a las 05:00 AM.",
+      "correct_letter": "C",
+      "why": "El documento estipula que el cierre administrativo debe realizarse antes de las 04:00 AM y exige explícitamente: 'Confirmar sincronización legal MR-HOSPE sin errores antes de las 04:00 AM'.",
+      "imagen": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgKOO3GfxZtmFnLJSCXcZBrw_jhHsu16LQV8kzYorJ0kUq-zfJfOWSJrT_V5bgtCh7lioPkYob8nqwNDfGqxTcGDr6-2gy5BiEsV77B8krO8C5VL2j4fazyo9fX3fCPbRU-YQwELNL7eLmJP-aiuq9chygL2ssZ_7fgIBTPog8IbGB3dWfgYQ_UDBJkyOzw/s848/HOSPE.png",
+      "imagen_explicacion": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgKOO3GfxZtmFnLJSCXcZBrw_jhHsu16LQV8kzYorJ0kUq-zfJfOWSJrT_V5bgtCh7lioPkYob8nqwNDfGqxTcGDr6-2gy5BiEsV77B8krO8C5VL2j4fazyo9fX3fCPbRU-YQwELNL7eLmJP-aiuq9chygL2ssZ_7fgIBTPog8IbGB3dWfgYQ_UDBJkyOzw/s848/HOSPE.png"
     }
   ]
 };
