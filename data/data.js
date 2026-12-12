@@ -1,8 +1,8 @@
 // Autogenerado a partir de data/plantilla_preguntas_unica.csv
-// Actualizado: 2026-12-11T22:55:04+00:00 (352 preguntas)
+// Actualizado: 2026-12-12T21:36:20+00:00 (358 preguntas)
 window.QUIZ = {
-  "count": 352,
-  "updated_at": "2026-12-11T22:55:04+00:00",
+  "count": 358,
+  "updated_at": "2026-12-12T21:36:20+00:00",
   "questions": [
     {
       "id": 1,
@@ -4968,6 +4968,90 @@ window.QUIZ = {
       "why": "El documento estipula que el cierre administrativo debe realizarse antes de las 04:00 AM y exige explícitamente: 'Confirmar sincronización legal MR-HOSPE sin errores antes de las 04:00 AM'.",
       "imagen": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgKOO3GfxZtmFnLJSCXcZBrw_jhHsu16LQV8kzYorJ0kUq-zfJfOWSJrT_V5bgtCh7lioPkYob8nqwNDfGqxTcGDr6-2gy5BiEsV77B8krO8C5VL2j4fazyo9fX3fCPbRU-YQwELNL7eLmJP-aiuq9chygL2ssZ_7fgIBTPog8IbGB3dWfgYQ_UDBJkyOzw/s848/HOSPE.png",
       "imagen_explicacion": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgKOO3GfxZtmFnLJSCXcZBrw_jhHsu16LQV8kzYorJ0kUq-zfJfOWSJrT_V5bgtCh7lioPkYob8nqwNDfGqxTcGDr6-2gy5BiEsV77B8krO8C5VL2j4fazyo9fX3fCPbRU-YQwELNL7eLmJP-aiuq9chygL2ssZ_7fgIBTPog8IbGB3dWfgYQ_UDBJkyOzw/s848/HOSPE.png"
+    },
+    {
+      "id": 357,
+      "departamento": "Recepción",
+      "categoria": "Turnos y Personal",
+      "submodulo": "Turno de Tarde",
+      "nivel": "Intermedio",
+      "texto": "¿Qué procedimiento operativo obligatorio debe realizar el recepcionista del turno de tarde a las 21:00 respecto a las llegadas pendientes?",
+      "A": "Pasar directamente a No-Show todas las reservas que no hayan hecho el check-in online y liberar el inventario para walk-ins.",
+      "B": "Realizar una revisión crítica de las llegadas pendientes, confirmar que estén activas y anular aquellas que no cumplan los requisitos establecidos o garantías de cobro.",
+      "C": "Contactar telefónicamente a cada huésped con reserva directa para solicitar el pago por enlace bancario antes del relevo de noche.",
+      "D": "Bloquear temporalmente las habitaciones asignadas en estado 'fuera de servicio' hasta recibir confirmación por correo de la hora de llegada.",
+      "correct_letter": "B",
+      "why": "Según el protocolo operativo de la sección de Llegadas (Check-in), a las 21:00 es obligatorio realizar una revisión crítica de las reservas pendientes para confirmar que siguen activas y proceder a anular las que carezcan de garantías de cobro o no cumplan los requisitos."
+    },
+    {
+      "id": 358,
+      "departamento": "Recepción",
+      "categoria": "Turnos y Personal",
+      "submodulo": "Turno de Tarde",
+      "nivel": "Intermedio",
+      "texto": "En cuanto a la coordinación operativa con Alimentos & Bebidas (A&B) y SPA durante el turno de tarde, ¿qué herramientas y comprobaciones deben mantenerse al día?",
+      "A": "MesaChef para A&B (mantenerlo activo, revisar pensiones activas y previsión diaria) y Zenith Manager para SPA (comprobar reservas activas para evitar conflictos de horario).",
+      "B": "GEST-SPA para el comedor (asignación de mesas) y Channel Manager para confirmar los vales de circuito termal emitidos en el día.",
+      "C": "Bajo ningún concepto se gestiona SPA o A&B en el turno de tarde, ya que cada departamento coordina sus previsiones de forma independiente con Dirección.",
+      "D": "MesaChef únicamente para registrar los walk-ins de cafetería y ResaSpa para bloquear las cabinas de masaje que presenten averías.",
+      "correct_letter": "A",
+      "why": "El manual establece explícitamente mantener activo MesaChef para revisar pensiones (comunicando nuevas MP/PC) y entregar la previsión a cocina/sala, y utilizar Zenith Manager para cotejar que todas las reservas de SPA estén activas evitando conflictos de horario."
+    },
+    {
+      "id": 359,
+      "departamento": "Recepción",
+      "categoria": "Turnos y Personal",
+      "submodulo": "Turno de Tarde",
+      "nivel": "Básico",
+      "texto": "Durante el cierre de turno y relevo de las 23:00, ¿cuál es la norma taxativa estipulada respecto a la gestión y cuadre de la caja?",
+      "A": "Se permite adelantar dinero para compras menores o gastos urgentes siempre que se deje un vale firmado y fechado en el cajón.",
+      "B": "Si el efectivo no cuadra por diferencias inferiores a 10 €, se anotará en la agenda para que el turno de mañana lo compense con el cambio base.",
+      "C": "El recepcionista no puede marcharse sin cuadrar la caja (verificando efectivo y cobros con tarjeta) y está terminantemente prohibido coger dinero de caja, incluso dejando vale.",
+      "D": "El cuadre de datáfonos se delega al recepcionista de noche; la tarde solo realiza el recuento de los sobres de depósito bancario.",
+      "correct_letter": "C",
+      "why": "El manual indica con claridad que no se debe abandonar el puesto sin cuadrar la caja (efectivo y cobros con tarjeta coincidentes) y remarca taxativamente que está prohibido coger dinero de la caja ni dejando vale."
+    },
+    {
+      "id": 360,
+      "departamento": "Recepción",
+      "categoria": "Reservas y Sistemas",
+      "submodulo": "Tarifas y Políticas",
+      "nivel": "Intermedio",
+      "texto": "Según el protocolo maestro de revisión de reservas, ¿qué acciones sobre garantías y depósitos deben completarse obligatoriamente en el Turno de Tardes antes de las 21:00 h?",
+      "A": "Comprobar que todas las reservas estén prepagadas o con tarjeta activa en el channel, y cargar el depósito a las reservas que no lleguen antes de las 21:00 h.",
+      "B": "Cargar el 100% de todas las entradas pendientes del día y liberar las reservas sin tarjeta garantizada que no hayan respondido al teléfono.",
+      "C": "Emitir el listado definitivo de pendientes de entrada para sustituir al de la mañana y esperar al cierre nocturno para procesar cobros.",
+      "D": "Contactar con las agencias emisoras para solicitar el cobro por TPV virtual de las llegadas nocturnas sin prepago confirmado.",
+      "correct_letter": "A",
+      "why": "El protocolo estipula para el Turno de Tardes (antes de las 21:00 h): comprobar que todas las reservas estén prepagadas o tengan tarjeta cargable activa en el channel, y cargar a la tarjeta de depósito aquellas reservas que no lleguen antes de las 21:00 h."
+    },
+    {
+      "id": 361,
+      "departamento": "Recepción",
+      "categoria": "Reservas y Sistemas",
+      "submodulo": "Tarifas y Políticas",
+      "nivel": "Intermedio",
+      "texto": "De acuerdo con las políticas de cancelación y no-show del protocolo, ¿cómo se gestiona operativamente el No-Show de una reserva directa en comparación con una de agencia?",
+      "A": "En la reserva directa se carga la 1ª noche (requiere tarjeta registrada) y en la de agencia se carga la 1ª noche y se avisa a la agencia.",
+      "B": "En la reserva directa se carga el 100% de la estancia y en la de agencia se cobra únicamente si el cliente no canceló 24h antes.",
+      "C": "En ambos casos se aplica un cargo del 100% de la estancia total facturando directamente a la tarjeta de crédito del huésped.",
+      "D": "En la reserva directa se anula sin gastos si no llegó antes de las 16:00h y en la de agencia se cobra la estancia completa a crédito.",
+      "correct_letter": "A",
+      "why": "Según la tabla de políticas: para 'Directo' la gestión de no-show es 'Cargar 1ª noche (requiere tarjeta registrada)', mientras que para 'Agencias' es 'Cargar 1ª noche y avisar a la agencia'."
+    },
+    {
+      "id": 362,
+      "departamento": "Recepción",
+      "categoria": "Reservas y Sistemas",
+      "submodulo": "Tarifas y Políticas",
+      "nivel": "Básico",
+      "texto": "Durante la auditoría cruzada entre el PMS y el Channel Manager, ¿qué instrucción prioritaria marca el protocolo si surge una duda o discrepancia en el estado de una reserva?",
+      "A": "Acudir siempre a la intranet del canal para verificar su estado real.",
+      "B": "Prevalecer siempre los datos del PMS y dejar una nota interna para el turno de mañana.",
+      "C": "Modificar el Channel Manager para alinearlo con las fechas y tarifas del PMS.",
+      "D": "Cancelar la reserva en el PMS de forma preventiva para evitar overbooking.",
+      "correct_letter": "A",
+      "why": "El protocolo incluye una alerta operativa destacada: 'Ante dudas o diferencias entre PMS y Channel, acudir siempre a la intranet del canal para verificar su estado real'."
     }
   ]
 };
