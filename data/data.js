@@ -1,8 +1,8 @@
 // Autogenerado a partir de data/plantilla_preguntas_unica.csv
-// Actualizado: 2026-12-12T21:36:20+00:00 (358 preguntas)
+// Actualizado: 2026-12-13T20:56:37+00:00 (365 preguntas)
 window.QUIZ = {
-  "count": 358,
-  "updated_at": "2026-12-12T21:36:20+00:00",
+  "count": 365,
+  "updated_at": "2026-12-13T20:56:37+00:00",
   "questions": [
     {
       "id": 1,
@@ -5052,6 +5052,104 @@ window.QUIZ = {
       "D": "Cancelar la reserva en el PMS de forma preventiva para evitar overbooking.",
       "correct_letter": "A",
       "why": "El protocolo incluye una alerta operativa destacada: 'Ante dudas o diferencias entre PMS y Channel, acudir siempre a la intranet del canal para verificar su estado real'."
+    },
+    {
+      "id": 363,
+      "departamento": "Recepción",
+      "categoria": "Flujo de Recepción",
+      "submodulo": "Calidad e Incidencias",
+      "nivel": "Básico",
+      "texto": "Un cliente traslada en recepción una molestia leve durante su estancia. Según el protocolo de calidad de Sercotel Guadiana y Cumbria, ¿cuál es el procedimiento obligatorio a seguir?",
+      "A": "Solo es obligatorio registrar aquellas incidencias que impliquen compensación económica o cambio de habitación.",
+      "B": "Debe registrarse toda incidencia independientemente de su relevancia, accediendo en el navegador local a Carpeta 'Calidad' > Archivo 'Queja o sugerencia'.",
+      "C": "Se anota únicamente en las observaciones internas de la reserva en el PMS para información del turno saliente.",
+      "D": "Basta con avisar verbalmente al departamento implicado y anotarlo en el cuaderno de relevo si persiste al día siguiente.",
+      "correct_letter": "B",
+      "why": "El protocolo establece la obligación de registrar toda incidencia expresada por los clientes, independientemente de su relevancia, utilizando el canal oficial: Navegador Local: Carpeta 'Calidad' > Archivo 'Queja o sugerencia'."
+    },
+    {
+      "id": 364,
+      "departamento": "Recepción",
+      "categoria": "Flujo de Recepción",
+      "submodulo": "Calidad e Incidencias",
+      "nivel": "Intermedio",
+      "texto": "Al registrar una incidencia en el archivo oficial 'Queja o sugerencia' de la carpeta 'Calidad', ¿qué datos obligatorios exige el protocolo documentar?",
+      "A": "Fecha y hora exacta, Cliente y Nº Habitación, Motivo de la incidencia, Acción correctiva realizada y Nombre del recepcionista.",
+      "B": "Localizador de reserva, canal de procedencia, importe de la estancia, motivo y visto bueno de Dirección.",
+      "C": "Nombre del cliente, teléfono de contacto, tipología de queja y valoración de satisfacción de 1 a 5.",
+      "D": "Fecha de entrada y salida, Nº Habitación, coste económico de la solución aplicada y turno de trabajo.",
+      "correct_letter": "A",
+      "why": "Los 5 datos requeridos taxativamente por el protocolo son: Fecha y Hora exacta, Cliente y Nº Habitación, Motivo de la incidencia, Acción correctiva realizada y Nombre del recepcionista."
+    },
+    {
+      "id": 365,
+      "departamento": "Recep-Guadiana",
+      "categoria": "Reservas y Sistemas",
+      "submodulo": "Tarifas y Políticas",
+      "nivel": "Intermedio",
+      "texto": "Según las directrices del manual maestro de operaciones, ¿en qué establecimiento es obligatorio el uso de la herramienta SoulGuest y cuál es su propósito operativo?",
+      "A": "Se utiliza indistintamente en Sercotel Guadiana y Cumbria Spa&Hotel para la codificación y duplicado de llaves electrónicas.",
+      "B": "Es una herramienta exclusiva de Cumbria Spa&Hotel para la sincronización de reservas y cobro mediante TPV virtual.",
+      "C": "Es de uso obligatorio exclusivamente en el Hotel Guadiana para la digitalización de flujos operativos y estándares del centro.",
+      "D": "Es una plataforma compartida por ambos hoteles para la gestión de auditorías nocturnas y bloqueos de disponibilidad en OTAs.",
+      "correct_letter": "C",
+      "why": "El manual establece expresamente en el apartado de herramientas técnicas que el uso del ecosistema SoulGuest es un requisito obligatorio exclusivamente en el Hotel Guadiana para la digitalización de procesos y cumplimiento de estándares de servicio del establecimiento."
+    },
+    {
+      "id": 366,
+      "departamento": "Recepción",
+      "categoria": "Reservas y Sistemas",
+      "submodulo": "Tarifas y Políticas",
+      "nivel": "Intermedio",
+      "texto": "Un cliente solicita en recepción autorización para un Late Check-Out un martes hasta las 18:00 h. De acuerdo con el protocolo interno, ¿qué condiciones previas deben cumplirse y qué tarifa corresponde aplicar?",
+      "A": "Puede autorizarse siempre que la ocupación sea inferior al 75%, se puede confirmar en el check-in y tiene un suplemento fijo de 15 €.",
+      "B": "Solo puede autorizarse si la ocupación es menor al 60%, se confirma únicamente el día anterior y aplica un suplemento de 20 €.",
+      "C": "Se autoriza independientemente de la ocupación si Pisos da el visto bueno matinal, confirmándose el mismo día por 15 €.",
+      "D": "Solo puede autorizarse con ocupación inferior al 60%, permitiéndose la confirmación con hasta 48 horas de antelación por 25 €.",
+      "correct_letter": "B",
+      "why": "El protocolo de Late Check-Out establece un control estricto: solo se autoriza si la ocupación es inferior al 60%, la gestión es exclusiva en Recepción confirmándose únicamente el día anterior, y la tarifa de lunes a sábado hasta las 19:00 h es de 20 € (pasadas las 19:00 h se cobra noche completa)."
+    },
+    {
+      "id": 367,
+      "departamento": "Recepción",
+      "categoria": "Reservas y Sistemas",
+      "submodulo": "Tarifas y Políticas",
+      "nivel": "Intermedio",
+      "texto": "Al gestionar una reserva para una empresa con tarifa negociada, compruebas que la tarifa dinámica disponible para esa fecha es inferior a su precio negociado. ¿Cómo debes actuar según el manual de tarifas?",
+      "A": "Aplicar la tarifa dinámica seleccionándola en el campo de asignación de tarifa e informar al cliente como ajuste excepcional, sin escribir la tarifa a mano en observaciones.",
+      "B": "Mantener obligatoriamente la tarifa negociada, ya que los acuerdos corporativos no pueden fluctuar ni beneficiarse de tarifas dinámicas.",
+      "C": "Seleccionar la tarifa negociada y aplicar un descuento libre en el desglose de cargos para igualar el precio dinámico, justificándolo en el Cardex.",
+      "D": "Asignar la tarifa negociada y escribir en el campo de observaciones el precio menor dinámico para que el recepcionista del turno de salida lo modifique.",
+      "correct_letter": "A",
+      "why": "Bajo la política de 'Mejor Tarifa Garantizada', si la dinámica es menor que la negociada, se aplica la dinámica informando al cliente como un ajuste excepcional. Además, existe una prohibición expresa de escribir tarifas en observaciones; siempre debe utilizarse el campo formal de asignación de tarifa."
+    },
+    {
+      "id": 368,
+      "departamento": "Recep-Cumbria",
+      "categoria": "Flujo de Recepción",
+      "submodulo": "Calidad e Incidencias",
+      "nivel": "Intermedio",
+      "texto": "Según el protocolo de «La Cuenta del Huésped» de Cumbriahotel, si se modifica algún dato de la reserva (como el titular o el número de noches) y se detecta una inconsistencia en la cuenta, ¿qué procedimiento debe seguirse en el PMS?",
+      "A": "Emitir una nueva Factura Anticipada tras revisar y verificar la cuenta.",
+      "B": "Ajustar manualmente el saldo pendiente durante el proceso de check-out definitivo.",
+      "C": "Traspasar la diferencia a un depósito de garantía hasta la salida del cliente.",
+      "D": "Cancelar la factura anterior mediante abono y no emitir nuevo documento hasta la salida.",
+      "correct_letter": "A",
+      "why": "El Pilar 1 (La Cuenta del Huésped) establece que ante cualquier cambio de titular o noches es obligatorio revisar la cuenta y, si existe inconsistencia, emitir una nueva Factura Anticipada en el PMS."
+    },
+    {
+      "id": 369,
+      "departamento": "Recep-Cumbria",
+      "categoria": "Flujo de Recepción",
+      "submodulo": "Calidad e Incidencias",
+      "nivel": "Básico",
+      "texto": "En la operativa de Cumbriahotel, dentro del protocolo de «Gestión de Incidentes», ¿qué tipos de averías o incidencias están catalogadas con prioridad absoluta para una respuesta inmediata?",
+      "A": "Discrepancias en el importe del minibar, tasa turística o cobros de parking.",
+      "B": "Averías o problemas relativos a agua, limpieza o servicio técnico.",
+      "C": "Peticiones de cambio de habitación por vistas o solicitud de almohadas extra.",
+      "D": "Consultas de transporte hacia la Plaza Mayor o reservas para la pista de pádel.",
+      "correct_letter": "B",
+      "why": "El Pilar 3 (Gestión de Incidentes) define expresamente que cualquier incidencia de agua, limpieza o técnico constituye una prioridad absoluta que requiere respuesta inmediata y registro en el formulario oficial."
     }
   ]
 };

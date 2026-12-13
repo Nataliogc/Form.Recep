@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "last_run": "2026-12-12T21:36:20+00:00",
+  "last_run": "2026-12-13T20:56:37+00:00",
   "protocols": {
     "f3c398578147": {
       "title": "Procedimiento operativo - Organización, seguimiento y resolución durante el turno de Recepción",
@@ -1451,6 +1451,53 @@
         360,
         361,
         362
+      ]
+    },
+    "49a6e0d2e648": {
+      "title": "📢 Registro de incidencias durante la estancia de los clientes",
+      "section": "2.3.2",
+      "updated": "2026-06-05T20:16:30.000Z",
+      "hash": "a1f39c3dd1de7f64",
+      "question_ids": [
+        363,
+        364
+      ]
+    },
+    "9f5c6c86205b": {
+      "title": "👪 Gestión reservas grupos",
+      "section": "4.1.1",
+      "updated": "2026-05-25T19:32:45.366Z",
+      "hash": "df326d491b161340",
+      "question_ids": [],
+      "skipped_non_operational": true
+    },
+    "7d2f84ca357c": {
+      "title": "Elementos Fundamentales para una Recepción Eficiente",
+      "section": "1.1",
+      "updated": "2026-05-25T18:14:24.279Z",
+      "hash": "e788617c5a0b516f",
+      "question_ids": [
+        365
+      ]
+    },
+    "62910e69d7d3": {
+      "title": "🏷️ Tarifas 2026 👤 Individuales",
+      "section": "3.1.1",
+      "updated": "2026-05-25T14:07:08.079Z",
+      "hash": "3820d3d46bb1c7b3",
+      "question_ids": [
+        366,
+        367
+      ]
+    },
+    "e2f237b1ea12": {
+      "title": "⭐ Prevención de Reseñas Negativas",
+      "section": "2.3.3",
+      "updated": "2026-05-25T13:47:15.595Z",
+      "hash": "4462a3cebb66d0bb",
+      "question_ids": [
+        368,
+        369
       ]
     }
   }
