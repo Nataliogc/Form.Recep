@@ -1,8 +1,8 @@
 // Autogenerado a partir de data/plantilla_preguntas_unica.csv
-// Actualizado: 2026-12-13T20:56:37+00:00 (365 preguntas)
+// Actualizado: 2026-12-15T00:36:17+00:00 (374 preguntas)
 window.QUIZ = {
-  "count": 365,
-  "updated_at": "2026-12-13T20:56:37+00:00",
+  "count": 374,
+  "updated_at": "2026-12-15T00:36:17+00:00",
   "questions": [
     {
       "id": 1,
@@ -5150,6 +5150,134 @@ window.QUIZ = {
       "D": "Consultas de transporte hacia la Plaza Mayor o reservas para la pista de pádel.",
       "correct_letter": "B",
       "why": "El Pilar 3 (Gestión de Incidentes) define expresamente que cualquier incidencia de agua, limpieza o técnico constituye una prioridad absoluta que requiere respuesta inmediata y registro en el formulario oficial."
+    },
+    {
+      "id": 370,
+      "departamento": "Recep-Cumbria",
+      "categoria": "Flujo de Recepción",
+      "submodulo": "Finanzas y Caja",
+      "nivel": "Intermedio",
+      "texto": "Según el protocolo operativo de gestión diurna del Hotel Cumbria, ¿cuál es el procedimiento obligatorio a seguir durante la entrega de turno respecto al control de caja?",
+      "A": "Emitir directamente el Cierre Fiscal (Z), retirar todo el efectivo a caja fuerte y dejar la firma digital en el PMS.",
+      "B": "Emitir el Listado 'X' de caja, contrastar el Efectivo Real frente al PMS y plasmar la Firma Física Obligatoria.",
+      "C": "Comprobar visualmente los cobros con tarjeta, aplazar los cargos pendientes al turno de noche y renovar la dotación fija.",
+      "D": "Contar la dotación de cambio al final del turno y reportar los descuadres únicamente en el informe de auditoría nocturna.",
+      "correct_letter": "B",
+      "why": "El Checklist de Entrega de la gestión diurna establece dos pasos obligatorios: 01. Emisión del Listado 'X' de caja y 02. Cuadre Efectivo Real vs PMS, acompañado de la Firma Física Obligatoria en el documento."
+    },
+    {
+      "id": 371,
+      "departamento": "Recep-Cumbria",
+      "categoria": "Flujo de Recepción",
+      "submodulo": "Finanzas y Caja",
+      "nivel": "Avanzado",
+      "texto": "Al preparar el depósito en caja fuerte y organizar la documentación de cierre según el estándar de 'Excelencia Operativa' del hotel, ¿qué requisitos deben cumplirse?",
+      "A": "Depositar únicamente el efectivo sobrante sin desglose analítico, guardando los cierres de TPV en el clasificador de mostrador.",
+      "B": "Agrupar todos los tickets del día en un único fajo sin clasificar por turnos, validándolo exclusivamente con el cierre Z fiscal.",
+      "C": "Consolidar la documentación por bloques de turno con firmas legibles, desglose analítico y depósito en caja fuerte de Efectivo + Cierres TPV + Vales.",
+      "D": "Custodiar los vales y tickets en la bandeja de recepción hasta la auditoría nocturna de 24 horas, ingresando solo el papel moneda.",
+      "correct_letter": "C",
+      "why": "El estándar de excelencia operativa exige que la documentación esté debidamente consolidada por bloques de turno, validada con firmas legibles y con desglose analítico, depositando en caja fuerte el conjunto de Efectivo + Cierres TPV + Vales.",
+      "imagen": "https://lh3.googleusercontent.com/d/1EYoX6cskM8sW4UP5e0_-pEGUn8W8ejJm",
+      "imagen_explicacion": "https://lh3.googleusercontent.com/d/1EYoX6cskM8sW4UP5e0_-pEGUn8W8ejJm"
+    },
+    {
+      "id": 372,
+      "departamento": "Recepción",
+      "categoria": "Seguridad",
+      "submodulo": "Autoprotección y Emergencias",
+      "nivel": "Básico",
+      "texto": "Según la normativa interna de visitas en habitaciones, ¿cuál es el horario permitido para las visitas y qué requisito es obligatorio antes de franquearles el acceso a la zona de habitaciones?",
+      "A": "El horario es de 08:00 a 00:00 h; basta con que el huésped titular llame a recepción o autorice verbalmente el acceso del acompañante.",
+      "B": "El horario es de 09:00 a 22:00 h; el visitante debe identificarse obligatoriamente en recepción mediante DNI, pasaporte o documento oficial válido.",
+      "C": "El horario es de 10:00 a 23:00 h; se debe tomar una fotografía de la visita y archivarla temporalmente en el registro interno del día.",
+      "D": "El horario es de 09:00 a 21:00 h; la visita debe firmar únicamente un libro de control manual sin necesidad de aportar documento físico.",
+      "correct_letter": "B",
+      "why": "El protocolo fija taxativamente el horario de visitas de 09:00 a 22:00 h y exige que todo visitante se identifique formalmente en Recepción con DNI, pasaporte o documento oficial válido antes de acceder a la zona de habitaciones."
+    },
+    {
+      "id": 373,
+      "departamento": "Recepción",
+      "categoria": "Flujo de Recepción",
+      "submodulo": "El Ciclo del Huésped",
+      "nivel": "Intermedio",
+      "texto": "Un huésped informa en recepción de que su visita se quedará a dormir con él esa noche. Conforme al protocolo de pernocta, ¿qué procedimiento operativo exacto debe ejecutar el recepcionista?",
+      "A": "Cobrar un suplemento de visitante nocturno en efectivo sin necesidad de modificar el registro de la habitación si la persona sale antes de las 08:00 h.",
+      "B": "Anotar el nombre y DNI del acompañante en el libro de novedades del turno de noche para que el turno de mañana cobre el recargo al hacer el check-out.",
+      "C": "Completar el proceso de check-in, registrar la documentación legal obligatoria (ficha policial), actualizar la ocupación de la habitación y aplicar la tarifa correspondiente en el PMS.",
+      "D": "Denegar la pernocta de inmediato y rescindir la reserva del titular por haber introducido personas ajenas sin reserva previa anticipada.",
+      "correct_letter": "C",
+      "why": "No se permite la pernocta de personas no registradas legalmente. Si el visitante se queda a dormir, es obligatorio completar el check-in con su documentación legal obligatoria (ficha de policía), actualizar la ocupación en el PMS y aplicar el suplemento o tarifa correspondiente."
+    },
+    {
+      "id": 374,
+      "departamento": "Recepción",
+      "categoria": "Flujo de Recepción",
+      "submodulo": "El Ciclo del Huésped",
+      "nivel": "Intermedio",
+      "texto": "Un cliente solicita en recepción autorización para un late check-out. Según el protocolo del hotel, ¿cuáles son los requisitos indispensables de disponibilidad y previsión para poder autorizarlo?",
+      "A": "Comprobar que la ocupación del hotel sea inferior al 60%, no autorizarlo en sábados o días de alta ocupación, y no confirmarlo antes del día anterior a la salida.",
+      "B": "Comprobar que la ocupación no supere el 75%, verificar si el cliente tiene paquete contratado y confirmarlo desde el momento del check-in.",
+      "C": "Verificar una ocupación inferior al 80%, solicitar visto bueno a Dirección y confirmarlo únicamente durante la mañana del mismo día de salida.",
+      "D": "Asegurar que la ocupación sea inferior al 50%, no autorizarlo en domingos bajo ninguna circunstancia y confirmarlo con 48 horas de antelación.",
+      "correct_letter": "A",
+      "why": "El protocolo establece taxativamente: verificar en el PMS que la ocupación sea inferior al 60% (si no, no se autoriza), no permitir late check-out en días de alta ocupación o sábados (aunque esté incluido en paquete, siempre está sujeto a disponibilidad) y no confirmar antes del día anterior a la salida."
+    },
+    {
+      "id": 375,
+      "departamento": "Recepción",
+      "categoria": "Flujo de Recepción",
+      "submodulo": "El Ciclo del Huésped",
+      "nivel": "Intermedio",
+      "texto": "Al gestionar un late check-out hasta las 19:00h un domingo (no incluido en tarifa), ¿qué importe corresponde aplicar y qué procedimiento operativo debe ejecutarse en el RACK?",
+      "A": "Cobrar 20€ y ampliar la fecha de salida de la reserva original en el RACK hasta el día siguiente.",
+      "B": "Cobrar 15€ y realizar un bloqueo en el RACK con la misma fecha de entrada y salida (ej. 5/7 – 5/7).",
+      "C": "Cobrar 15€ y dejar la habitación en estado sucio/dirty en el PMS sin registrar bloqueos en el RACK.",
+      "D": "Cobrar el 50% de la noche completa y bloquear el RACK marcando entrada el día actual y salida el día siguiente.",
+      "correct_letter": "B",
+      "why": "La tarifa establecida para salidas tardías hasta las 19:00h en domingos es de 15€ (frente a los 20€ de lunes a sábado). A nivel técnico, el protocolo exige realizar un bloqueo en el RACK con la misma fecha de entrada y salida (ejemplo 5/7 – 5/7) y avisar a Pisos/Gobernanta."
+    },
+    {
+      "id": 376,
+      "departamento": "Recepción",
+      "categoria": "Flujo de Recepción",
+      "submodulo": "El Ciclo del Huésped",
+      "nivel": "Intermedio",
+      "texto": "Según el protocolo de Check-out, ¿cuál es la 'Regla Contable de Oro' que debe cumplirse obligatoriamente antes de poder archivar una reserva como 'Check-out' en el PMS?",
+      "A": "Haber retenido una fianza preventiva de minibar durante un mínimo de 24 horas tras la marcha del huésped.",
+      "B": "Que la reserva no cuente con saldos pendientes, existan discrepancias en preautorizaciones o falte validar el tipo de facturación legal.",
+      "C": "Haber recibido la confirmación por escrito de Gobernanta indicando que la habitación no tiene desperfectos.",
+      "D": "Emitir obligatoriamente una factura nominal completa con NIF/CIF del cliente particular, independientemente del importe.",
+      "correct_letter": "B",
+      "why": "La Regla Contable de Oro estipula expresamente que 'Ninguna reserva puede ser archivada como Check-out si cuenta con saldos pendientes, discrepancias en preautorizaciones bancarias o si no se ha validado el tipo de facturación legal del huésped'."
+    },
+    {
+      "id": 377,
+      "departamento": "Recepción",
+      "categoria": "Flujo de Recepción",
+      "submodulo": "El Ciclo del Huésped",
+      "nivel": "Básico",
+      "texto": "Dentro de la Fase 1 (Control Físico) del checklist de auditoría del check-out, ¿qué cambio de estado inmediato debe registrarse en el PMS respecto a la habitación?",
+      "A": "Modificar de inmediato el estado de la habitación a 'Sucia' para avisar al departamento de Gobernanta.",
+      "B": "Marcar la habitación como 'Fuera de Servicio' hasta que el turno de tarde revise las sábanas.",
+      "C": "Cambiar el estado a 'Inspeccionada' si el cliente afirma no haber usado la cama ni el baño.",
+      "D": "Mantener la habitación en 'Ocupada' hasta que finalice el horario oficial de salida a las 12:00 h.",
+      "correct_letter": "A",
+      "why": "El Checklist de Auditoría (Fase 1: Control Físico) detalla que en el PMS Habitaciones se debe modificar de inmediato el estado de la habitación a 'Sucia' para Gobernanta en cuanto se devuelven las llaves."
+    },
+    {
+      "id": 378,
+      "departamento": "Recepción",
+      "categoria": "Flujo de Recepción",
+      "submodulo": "El Ciclo del Huésped",
+      "nivel": "Intermedio",
+      "texto": "Si al registrar la entrada del huésped se estableció una garantía mediante preautorización bancaria, ¿cómo debe gestionarse dicha garantía en el momento del cobro final durante el check-out?",
+      "A": "Comprobar si se ejecuta el cobro total sobre la preautorización o, si se abona por otra vía, liberar de inmediato el saldo retenido.",
+      "B": "Mantener la retención bancaria activa de forma automática durante 7 días naturales como garantía por posibles daños.",
+      "C": "Cobrar siempre la estancia en una transacción nueva y dejar que el banco emisor libere la preautorización al cabo de 30 días.",
+      "D": "Traspasar la preautorización a la cuenta de crédito del touroperador que gestiona la reserva.",
+      "correct_letter": "A",
+      "why": "El protocolo indica que se debe comprobar si se ejecuta el cobro total sobre la preautorización existente o si el cliente paga por otra vía, en cuyo caso se debe liberar de inmediato el saldo retenido."
     }
   ]
 };
