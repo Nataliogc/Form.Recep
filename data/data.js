@@ -1,8 +1,8 @@
 // Autogenerado a partir de data/plantilla_preguntas_unica.csv
-// Actualizado: 2026-12-16T16:49:20+00:00 (374 preguntas)
+// Actualizado: 2026-12-17T12:26:16+00:00 (379 preguntas)
 window.QUIZ = {
-  "count": 374,
-  "updated_at": "2026-12-16T16:49:20+00:00",
+  "count": 379,
+  "updated_at": "2026-12-17T12:26:16+00:00",
   "questions": [
     {
       "id": 1,
@@ -5278,6 +5278,84 @@ window.QUIZ = {
       "D": "Traspasar la preautorización a la cuenta de crédito del touroperador que gestiona la reserva.",
       "correct_letter": "A",
       "why": "El protocolo indica que se debe comprobar si se ejecuta el cobro total sobre la preautorización existente o si el cliente paga por otra vía, en cuyo caso se debe liberar de inmediato el saldo retenido."
+    },
+    {
+      "id": 379,
+      "departamento": "Recep-Guadiana",
+      "categoria": "Turnos y Personal",
+      "submodulo": "Turno de Noche",
+      "nivel": "Intermedio",
+      "texto": "Al dar de alta o actualizar los platos del Menú MELI en el TPV de Cafetería de Sercotel Guadiana, ¿qué configuración específica de precios y orden de impresión se debe aplicar a los artículos (PLUs)?",
+      "A": "Asignar precio 0,00 € en Cafetería y Restaurante, con orden de impresión 1 para primeros y segundos indistintamente.",
+      "B": "Precios a −1,00 € en Cafetería y Restaurante; asignando orden de impresión 1 para Primeros y orden 2 para Segundos dirigidos a Cocina.",
+      "C": "Imputar el precio íntegro del menú en el primer plato y 0,00 € en el segundo, con orden de impresión correlativa según la comanda.",
+      "D": "Introducir el PVP habitual de carta de cada plato y marcar orden de impresión 0 para que no envíe comanda duplicada a cocina.",
+      "correct_letter": "B",
+      "why": "El manual operativo de GH-TPV establece que tanto los primeros como los segundos platos deben configurarse con precios compensados de −1,00 € (tanto en Cafetería como en Restaurante) para que el importe total lo liquide el menú, marcando impresora de Cocina con orden 1 para primeros y orden 2 para segundos.",
+      "imagen": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEiOiOXqSH1R-zCbauiDswV0CtXfvLrxDVV2qT7WP-4iCBxtlNCmPKuY_9Y6WJ9Iy-jZ8_FKHAjBmpv7VOUgV9kUutc9DZD8NQv7ORSrmsp_RqD02c4vC_kP0x_MXwIuU-nrTyXkQSM3hITerpVZBZfkEOY1UC-jxHcchVia0LicCIQrP3R2-VRRbVBfTTpG/s200/2025-09-28.png",
+      "imagen_explicacion": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEiOiOXqSH1R-zCbauiDswV0CtXfvLrxDVV2qT7WP-4iCBxtlNCmPKuY_9Y6WJ9Iy-jZ8_FKHAjBmpv7VOUgV9kUutc9DZD8NQv7ORSrmsp_RqD02c4vC_kP0x_MXwIuU-nrTyXkQSM3hITerpVZBZfkEOY1UC-jxHcchVia0LicCIQrP3R2-VRRbVBfTTpG/s200/2025-09-28.png"
+    },
+    {
+      "id": 380,
+      "departamento": "Recep-Guadiana",
+      "categoria": "Turnos y Personal",
+      "submodulo": "Turno de Noche",
+      "nivel": "Intermedio",
+      "texto": "Durante el cierre del Turno de Noche, ¿cuál es el estándar establecido para el envío de informes a Central y Dirección desde Recepción?",
+      "A": "Exportar en PDF como 'YYYY-MM-DD_HOTEL_InformeNoche.pdf', asunto '[Noche] YYYY-MM-DD – Ocupación, Producción y Pendientes' e incluir un sumario de 3–5 líneas con los highlights (% ocupación, ADR, ingresos, riesgos).",
+      "B": "Guardar el extracto diario en formato Excel nombrándolo 'InformeNoche_DDMMAAAA.xlsx' y enviarlo sin cuerpo de mensaje únicamente al buzón de Dirección.",
+      "C": "Enviar únicamente el ticket de cierre de datáfono y arqueo de caja con el asunto 'Cierre Turno Noche' antes de las 06:00 h sin copia a Distribución.",
+      "D": "Consolidar los informes semanalmente en una carpeta local y enviar un resumen conjunto cada lunes al departamento financiero.",
+      "correct_letter": "A",
+      "why": "El protocolo del turno de noche exige exportar desde el PMS el informe con nomenclatura 'YYYY-MM-DD_HOTEL_InformeNoche.pdf', enviarlo a Central, Dirección y Distribución/Revenue (con CC al turno) bajo el asunto '[Noche] YYYY-MM-DD – Ocupación, Producción y Pendientes', agregando un resumen de 3 a 5 líneas con los datos operativos clave (% ocupación, ADR, ingresos y riesgos/alertas)."
+    },
+    {
+      "id": 381,
+      "departamento": "Recepción",
+      "categoria": "Reservas y Sistemas",
+      "submodulo": "Auditoría y Control",
+      "nivel": "Intermedio",
+      "texto": "Cuando se detecta sobreocupación (cifras en negativo en Disponibilidad) en una tipología concreta, ¿cuál es el procedimiento operativo correcto para solucionar el desajuste?",
+      "A": "Ajustar manualmente la columna blanca de Inventory introduciendo un valor compensatorio para forzar la disponibilidad.",
+      "B": "Reubicar desde la reserva que origina el conflicto cambiando su tipología y manteniendo el precio, evitando modificar la columna blanca de Inventory.",
+      "C": "Cerrar ventas en el Channel Manager y aplicar un release restrictivo en la tipología afectada hasta que se liberen habitaciones.",
+      "D": "Cancelar la última reserva entrada y reemitirla manualmente en la tipología superior con tarifa cero de cortesía.",
+      "correct_letter": "B",
+      "why": "El manual establece claramente: 'Evita tocar el Inventory: reubica siempre en la reserva que origina el conflicto' y 'evita tocar la columna blanca del Inventory. La corrección debe realizarse en la reserva que origina el conflicto'.",
+      "imagen": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhkXSqhKMhXs7ifVXCUbO2qmh799r7Mi6H2gH-TruxLEV0sXbnqLKb1XmdhlTVEVf0ByN3IX1hPAdQvQfWwOkQAgIEV5_jLO01g7VZOd3QMXD_1StKAHt7lEC1FKD2aF3Llj5Py6YZpOn2RDwFwMWwJM3llmxsQ1zoMYfOaaBk7JiFR_l_Tjzi3U_yf20F5/s1600/fgsdfgsfdgsdfgsdfgsdfgg.jpg",
+      "imagen_explicacion": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhkXSqhKMhXs7ifVXCUbO2qmh799r7Mi6H2gH-TruxLEV0sXbnqLKb1XmdhlTVEVf0ByN3IX1hPAdQvQfWwOkQAgIEV5_jLO01g7VZOd3QMXD_1StKAHt7lEC1FKD2aF3Llj5Py6YZpOn2RDwFwMWwJM3llmxsQ1zoMYfOaaBk7JiFR_l_Tjzi3U_yf20F5/s1600/fgsdfgsfdgsdfgsdfgsdfgg.jpg"
+    },
+    {
+      "id": 382,
+      "departamento": "Recepción",
+      "categoria": "Reservas y Sistemas",
+      "submodulo": "Auditoría y Control",
+      "nivel": "Intermedio",
+      "texto": "Dentro de la pestaña Ocupación → Disponibilidad, ¿qué acción abre el listado de reservas que permite seleccionar cuál reubicar?",
+      "A": "Hacer doble clic sobre el número negativo en el bloque superior (verde/blanco) de Disponibilidad.",
+      "B": "Pulsar en el bloque Ocupadas (blanco/salmón) sobre la celda de la tipología y día que se necesita modificar.",
+      "C": "Acceder al botón 'Ajustes de Rejilla' en la esquina superior derecha del Inventory.",
+      "D": "Filtrar en el listado general de llegadas por el estado 'Sin Habitación Asignada'.",
+      "correct_letter": "B",
+      "why": "Según el procedimiento: 'pulsa en el bloque Ocupadas la celda del tipo de habitación y día que quieres modificar (p. ej., cambiar una Doble a Triple → pulsa en Ocupadas · Doble). Se abrirá el listado de reservas de esa tipología y día'.",
+      "imagen": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEisuStuk8LXwG9dmcL0gz_ou_FcWmzcG37nnYji241LMHYCjBnqNyhw490qO0jCN2IA1KsTiO6jCrcTZgvYejpC4g_LY3vXkbLcne_yUG6v8pGwUJF3qd7zTpE-iGS0bZpwSs4Lhzja1P4t0-C3lJ1C8Ko4VfbZs0xbVFU_o6Sxu6XRTel1LNw1BvREPHVK/s1000/ddddddd.png",
+      "imagen_explicacion": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEit6-vakOArXG1oreqjhQgjJYES9jDnNwGLifAGLfRthgGkiFfSqTwZCPEKI7I44oLuhljuiSKpm_BUDYpRoKp7NvKnFyvKppcnk4sHTufdMFtWsdx2TtAh8FEKYfVbn1z7ismU-jY7ITwoaWu5u6a5lflBKB8msF4F6oisHW83O9AZR2WOwV7h-t7A9UQW/s1500/1.png"
+    },
+    {
+      "id": 383,
+      "departamento": "Recepción",
+      "categoria": "Reservas y Sistemas",
+      "submodulo": "Auditoría y Control",
+      "nivel": "Avanzado",
+      "texto": "Al cambiar la tipología de una reserva para solucionar un cuadre de ocupación, ¿qué pasos de comprobación y registro son obligatorios antes y después de guardar?",
+      "A": "Verificar que el PMS aplique el suplemento de la tipología superior y dejar nota en conserjería para cambio de amenities.",
+      "B": "Seleccionar 'mantener precio' (o reintroducir el importe original si recalcula) y añadir en Observaciones la traza obligatoria 'Cuadre orig: [tipo original]'.",
+      "C": "Modificar el régimen alimenticio para compensar la diferencia tarifaria e indicar 'Upgrade manual' en el bono de bienvenida.",
+      "D": "Crear un apunte de descuento directo en el folio por la diferencia de tarifa y avisar por email a Administración.",
+      "correct_letter": "B",
+      "why": "El manual exige comprobar previamente nº de personas y precio por día, seleccionar 'mantener precio' (o restaurarlo manualmente si el PMS lo recalcula) y dejar la traza obligatoria uniforme en Observaciones: 'Cuadre orig: [tipo de habitación reservado original]' (ej. 'Cuadre orig: DUI').",
+      "imagen": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhexwhQfuqaPYhW8i8tEX7IeYQP37GOlnbVG71xWSw5OiiM25_Yc1_X6EaAZuJIR2QRyyXGeS88jR7x94bzzLnDTfhktrWpTEVj25WuTF08OplzY2zQ5Z0XkFMOJMcKWzjpjFKom4bfzGcH3DWsMA1Gkan60LKp5Y91Z9Fp2KFz2793A7EjeEagS8F-52m3/s1500/Cuadre%20orig%20Dui.png",
+      "imagen_explicacion": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhexwhQfuqaPYhW8i8tEX7IeYQP37GOlnbVG71xWSw5OiiM25_Yc1_X6EaAZuJIR2QRyyXGeS88jR7x94bzzLnDTfhktrWpTEVj25WuTF08OplzY2zQ5Z0XkFMOJMcKWzjpjFKom4bfzGcH3DWsMA1Gkan60LKp5Y91Z9Fp2KFz2793A7EjeEagS8F-52m3/s1500/Cuadre%20orig%20Dui.png"
     }
   ]
 };

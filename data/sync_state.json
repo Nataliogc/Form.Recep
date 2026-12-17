@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "last_run": "2026-12-16T16:49:20+00:00",
+  "last_run": "2026-12-17T12:26:16+00:00",
   "protocols": {
     "f3c398578147": {
       "title": "Procedimiento operativo - Organización, seguimiento y resolución durante el turno de Recepción",
@@ -1547,6 +1547,43 @@
         376,
         377,
         378
+      ]
+    },
+    "2575e163dcd1": {
+      "title": "Claves para optimizar el tiempo en recepción sin perder la calma",
+      "section": "1.6",
+      "updated": "2026-05-25T12:09:40.051Z",
+      "hash": "f10272c5fd5cb256",
+      "question_ids": [],
+      "skipped_non_operational": true
+    },
+    "c08071d7cb37": {
+      "title": "🛎️ Procedimientos especiales Cumbria",
+      "section": "1.4.2",
+      "updated": "2026-05-25T12:02:58.331Z",
+      "hash": "0c136f8d6c00ed4d",
+      "question_ids": [],
+      "skipped_non_operational": true
+    },
+    "50befb31c0a3": {
+      "title": "🛎️ Procedimientos especiales Guadiana",
+      "section": "1.4.1",
+      "updated": "2026-05-25T12:00:58.933Z",
+      "hash": "ae325c1f4fb7f47c",
+      "question_ids": [
+        379,
+        380
+      ]
+    },
+    "1bba152be434": {
+      "title": "🛏️ Supervisión de Ocupación e Inventory",
+      "section": "3.2.2",
+      "updated": "2026-05-25T10:38:39.918Z",
+      "hash": "168eb9510c507ca4",
+      "question_ids": [
+        381,
+        382,
+        383
       ]
     }
   }
