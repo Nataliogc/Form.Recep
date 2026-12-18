@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "last_run": "2026-12-17T12:26:16+00:00",
+  "last_run": "2026-12-18T12:01:59+00:00",
   "protocols": {
     "f3c398578147": {
       "title": "Procedimiento operativo - Organización, seguimiento y resolución durante el turno de Recepción",
@@ -1584,6 +1584,18 @@
         381,
         382,
         383
+      ]
+    },
+    "5061c3c80921": {
+      "title": "📝 Check-in y bienvenida",
+      "section": "2.1.1",
+      "updated": "2026-05-25T12:52:52.871Z",
+      "hash": "9791eabf3ec06aa6",
+      "question_ids": [
+        384,
+        385,
+        386,
+        387
       ]
     }
   }

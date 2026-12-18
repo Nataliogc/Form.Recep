@@ -1,8 +1,8 @@
 // Autogenerado a partir de data/plantilla_preguntas_unica.csv
-// Actualizado: 2026-12-17T12:26:16+00:00 (379 preguntas)
+// Actualizado: 2026-12-18T12:01:59+00:00 (383 preguntas)
 window.QUIZ = {
-  "count": 379,
-  "updated_at": "2026-12-17T12:26:16+00:00",
+  "count": 383,
+  "updated_at": "2026-12-18T12:01:59+00:00",
   "questions": [
     {
       "id": 1,
@@ -5356,6 +5356,62 @@ window.QUIZ = {
       "why": "El manual exige comprobar previamente nº de personas y precio por día, seleccionar 'mantener precio' (o restaurarlo manualmente si el PMS lo recalcula) y dejar la traza obligatoria uniforme en Observaciones: 'Cuadre orig: [tipo de habitación reservado original]' (ej. 'Cuadre orig: DUI').",
       "imagen": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhexwhQfuqaPYhW8i8tEX7IeYQP37GOlnbVG71xWSw5OiiM25_Yc1_X6EaAZuJIR2QRyyXGeS88jR7x94bzzLnDTfhktrWpTEVj25WuTF08OplzY2zQ5Z0XkFMOJMcKWzjpjFKom4bfzGcH3DWsMA1Gkan60LKp5Y91Z9Fp2KFz2793A7EjeEagS8F-52m3/s1500/Cuadre%20orig%20Dui.png",
       "imagen_explicacion": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhexwhQfuqaPYhW8i8tEX7IeYQP37GOlnbVG71xWSw5OiiM25_Yc1_X6EaAZuJIR2QRyyXGeS88jR7x94bzzLnDTfhktrWpTEVj25WuTF08OplzY2zQ5Z0XkFMOJMcKWzjpjFKom4bfzGcH3DWsMA1Gkan60LKp5Y91Z9Fp2KFz2793A7EjeEagS8F-52m3/s1500/Cuadre%20orig%20Dui.png"
+    },
+    {
+      "id": 384,
+      "departamento": "Recepción",
+      "categoria": "Flujo de Recepción",
+      "submodulo": "El Ciclo del Huésped",
+      "nivel": "Intermedio",
+      "texto": "Durante el check-in, ¿cuál es el protocolo establecido respecto al cobro anticipado de la estancia y la asignación de crédito para consumos?",
+      "A": "Se debe cobrar el total únicamente a reservas directas sin tarjeta; en el resto de casos se otorga crédito ilimitado hasta el checkout.",
+      "B": "Se cobra el importe total de la estancia a clientes no habituales, parejas locales o perfiles sospechosos; ante dudas de comportamiento, se fija crédito de 0 € y los consumos se abonan al momento.",
+      "C": "El cobro de la estancia se efectúa siempre a la salida salvo en tarifas no reembolsables, reteniendo una fianza de 50 € en tarjeta para consumos de cafetería.",
+      "D": "A los clientes no habituales se les bloquea una preautorización del 150% de la estancia en tarjeta, impidiendo cualquier cargo directo a la habitación.",
+      "correct_letter": "B",
+      "why": "El manual estipula expresamente cobrar el importe total de la estancia a clientes no habituales, parejas locales o perfiles considerados sospechosos. Si se detectan dudas respecto al comportamiento, se establece un crédito preventivo de 0 € y los consumos adicionales deberán abonarse en el momento."
+    },
+    {
+      "id": 385,
+      "departamento": "Recepción",
+      "categoria": "Flujo de Recepción",
+      "submodulo": "El Ciclo del Huésped",
+      "nivel": "Intermedio",
+      "texto": "Al ofrecer y formalizar un upselling de 'Spa Cumbria Bienestar' a un cliente alojado en Sercotel Guadiana, ¿qué aspectos logísticos y de backoffice deben cumplirse?",
+      "A": "El traslado está incluido en lanzadera del hotel; en el PMS solo debe indicarse en observaciones sin crear un cargo extra.",
+      "B": "El cliente debe desplazarse por su cuenta hasta el hotel Cumbria; además, se debe confirmar horario y cupo, registrar el extra en el PMS indicando hora y número de personas.",
+      "C": "Los clientes de Sercotel Guadiana tienen acceso exclusivo al spa en horario de mañana y la reserva se confirma directamente por WhatsApp con el terapeuta de turno.",
+      "D": "El servicio solo puede comercializarse si el cliente contrata pensión completa, cargándose como suplemento directo de restauración en el PMS.",
+      "correct_letter": "B",
+      "why": "El protocolo indica que el Spa Cumbria Bienestar aplica a huéspedes de Guadiana y Cumbria. En la logística para Guadiana debe especificarse que el traslado corre por cuenta del cliente (Cumbria tiene acceso directo), confirmar horario y cupo, y en backoffice añadir el extra 'Spa Cumbria Bienestar' anotando hora reservada y número de personas."
+    },
+    {
+      "id": 386,
+      "departamento": "Recepción",
+      "categoria": "Flujo de Recepción",
+      "submodulo": "El Ciclo del Huésped",
+      "nivel": "Básico",
+      "texto": "Según el micro-guion y las directrices de upselling en el mostrador de check-in, ¿cuál es la estructura recomendada y la 'regla de oro' para presentar mejoras al cliente?",
+      "A": "Presentar un catálogo con todos los servicios disponibles nada más recibir al cliente, indicando primero el suplemento exacto para filtrar su presupuesto.",
+      "B": "Ofrecer un máximo de 2 propuestas adaptadas a la motivación del viaje, aplicando la fórmula 'beneficio + precio' y cerrando con una pregunta que invite a decidir.",
+      "C": "Ofrecer únicamente el desayuno buffet a la llegada y reservar el resto de servicios (spa o habitaciones superiores) para la llamada de cortesía del día siguiente.",
+      "D": "Plantear hasta 4 alternativas de mejora destacando el porcentaje de descuento respecto a la tarifa estándar antes de detallar los servicios incluidos.",
+      "correct_letter": "B",
+      "why": "La regla de oro del manual establece ofrecer un máximo de 2 propuestas, utilizando siempre la fórmula 'beneficio + precio' (explicar el valor antes de mencionar el coste) y finalizando con una pregunta de cierre, evitando listar extras de golpe sin filtrar."
+    },
+    {
+      "id": 387,
+      "departamento": "Recepción",
+      "categoria": "Reservas y Sistemas",
+      "submodulo": "Tarifas y Políticas",
+      "nivel": "Avanzado",
+      "texto": "Si un cliente solicita factura a nombre de una empresa que no figura en el PMS, ¿qué datos deben recopilarse y cuál es el procedimiento operativo para configurar la ficha?",
+      "A": "Solicitar únicamente el CIF y remitir al cliente a administración por email para que validen el alta antes del checkout.",
+      "B": "Solicitar solo el nombre fiscal y CP; en el PMS se factura directamente a la cuenta genérica de mostrador con un comentario interno.",
+      "C": "Recoger nombre fiscal, CIF/NIF, dirección fiscal (CP y localidad) y email; crear la ficha en el PMS con tarifa especial si aplica, comprobar/solicitar crédito y asignar el formato contable (ej. 430+número de ficha).",
+      "D": "Pedir tarjeta de visita de la empresa y cobrar de inmediato en metálico, ya que no se permite emitir facturas a empresas de nueva creación sin contrato corporativo firmado.",
+      "correct_letter": "C",
+      "why": "El manual requiere solicitar nombre fiscal completo, CIF/NIF, dirección fiscal (CP y localidad) y correo de facturación. Si la empresa no figura, se debe crear la ficha correspondiente, incluir tarifa especial si aplica, solicitar o verificar autorización de crédito y asignar el formato adecuado a la cuenta (ej. 430+número de ficha)."
     }
   ]
 };
