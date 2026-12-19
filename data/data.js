@@ -1,8 +1,8 @@
 // Autogenerado a partir de data/plantilla_preguntas_unica.csv
-// Actualizado: 2026-12-18T12:01:59+00:00 (383 preguntas)
+// Actualizado: 2026-12-19T11:37:29+00:00 (385 preguntas)
 window.QUIZ = {
-  "count": 383,
-  "updated_at": "2026-12-18T12:01:59+00:00",
+  "count": 385,
+  "updated_at": "2026-12-19T11:37:29+00:00",
   "questions": [
     {
       "id": 1,
@@ -5412,6 +5412,34 @@ window.QUIZ = {
       "D": "Pedir tarjeta de visita de la empresa y cobrar de inmediato en metálico, ya que no se permite emitir facturas a empresas de nueva creación sin contrato corporativo firmado.",
       "correct_letter": "C",
       "why": "El manual requiere solicitar nombre fiscal completo, CIF/NIF, dirección fiscal (CP y localidad) y correo de facturación. Si la empresa no figura, se debe crear la ficha correspondiente, incluir tarifa especial si aplica, solicitar o verificar autorización de crédito y asignar el formato adecuado a la cuenta (ej. 430+número de ficha)."
+    },
+    {
+      "id": 388,
+      "departamento": "Recepción",
+      "categoria": "Flujo de Recepción",
+      "submodulo": "Finanzas y Caja",
+      "nivel": "Intermedio",
+      "texto": "Al realizar el cuadre y cruce diario entre los movimientos del TPV virtual y la caja del PMS, ¿qué criterio debe aplicarse respecto a los cargos pertenecientes al Spa?",
+      "A": "Deben excluirse del cálculo de la caja de recepción los importes del Spa no gestionados desde el mostrador, teniendo en cuenta que en Cumbria estas entradas se identifican con la letra 'Z'.",
+      "B": "Se deben sumar obligatoriamente todos los movimientos del TPV virtual al arqueo de recepción, liquidando posteriormente la diferencia interna con el departamento de Spa.",
+      "C": "En ambos hoteles los cobros de Spa van a un terminal físico distinto, por lo que cualquier movimiento reflejado en el TPV virtual corresponde íntegramente al hotel.",
+      "D": "Las transacciones identificadas con la letra 'Z' en Cumbria deben anularse inmediatamente y solicitarse de nuevo mediante enlace manual al cliente.",
+      "correct_letter": "A",
+      "why": "El manual indica que en Cumbria ciertas entradas corresponden a Spa (identificadas con la letra 'Z') y que, para cuadrar la caja de tarjetas virtuales del día, se deben excluir del cálculo de recepción aquellos importes del Spa que no hayan sido gestionados directamente desde recepción."
+    },
+    {
+      "id": 389,
+      "departamento": "Recep-Cumbria",
+      "categoria": "Reservas y Sistemas",
+      "submodulo": "Tarifas y Políticas",
+      "nivel": "Intermedio",
+      "texto": "Al emitir una solicitud manual de pago (enlace de pago) desde el TPV virtual en Cumbria, ¿qué consideraciones de formato y vigencia deben respetarse según el protocolo?",
+      "A": "El importe debe introducirse utilizando coma decimal (ej. 100,00) y la fecha de caducidad expira automáticamente a las 24 horas si no se edita.",
+      "B": "El importe debe escribirse obligatoriamente con punto decimal (ej. 100.00, no coma) y la fecha de caducidad puede dejarse en blanco para que el enlace no caduque.",
+      "C": "El sistema exige indicar el importe en números enteros sin decimales y es obligatorio fijar una caducidad máxima de 72 horas para evitar fraudes.",
+      "D": "El campo de importe debe contener el símbolo de divisa (€) y la caducidad queda sujeta a la fecha límite de cancelación gratuita de la reserva.",
+      "correct_letter": "B",
+      "why": "El protocolo de 'Solicitar Pago' en Cumbria especifica explícitamente rellenar el importe usando punto decimal y no coma (ej. 100.00), y señala que el campo de fecha de caducidad puede dejarse en blanco para que el enlace no caduque."
     }
   ]
 };
