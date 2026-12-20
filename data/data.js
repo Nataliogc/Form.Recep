@@ -1,8 +1,8 @@
 // Autogenerado a partir de data/plantilla_preguntas_unica.csv
-// Actualizado: 2026-12-19T11:37:29+00:00 (385 preguntas)
+// Actualizado: 2026-12-20T11:41:22+00:00 (387 preguntas)
 window.QUIZ = {
-  "count": 385,
-  "updated_at": "2026-12-19T11:37:29+00:00",
+  "count": 387,
+  "updated_at": "2026-12-20T11:41:22+00:00",
   "questions": [
     {
       "id": 1,
@@ -5440,6 +5440,34 @@ window.QUIZ = {
       "D": "El campo de importe debe contener el símbolo de divisa (€) y la caducidad queda sujeta a la fecha límite de cancelación gratuita de la reserva.",
       "correct_letter": "B",
       "why": "El protocolo de 'Solicitar Pago' en Cumbria especifica explícitamente rellenar el importe usando punto decimal y no coma (ej. 100.00), y señala que el campo de fecha de caducidad puede dejarse en blanco para que el enlace no caduque."
+    },
+    {
+      "id": 390,
+      "departamento": "Recepción",
+      "categoria": "Reservas y Sistemas",
+      "submodulo": "Auditoría y Control",
+      "nivel": "Intermedio",
+      "texto": "Si se recibe la instrucción operativa de dejar exclusivamente abierta la tarifa No Reembolsable (NR) en una fecha determinada, ¿cómo debe procederse en el panel de INVENTORY?",
+      "A": "Marcar únicamente la tarifa NR en el panel y aplicar sobre ella la acción de bloqueo o restricción en todos los canales.",
+      "B": "Seleccionar las tarifas a cerrar (AG, EBI, Estándar, Directo y regímenes) en todos los canales sin seleccionar NR, y verificar luego que NR mantiene activos sus regímenes sin cierres marcados.",
+      "C": "Poner a cero el inventario general de todas las tipologías de habitación y solicitar al Channel Manager que fuerce la apertura de la tarifa NRF.",
+      "D": "Aplicar un cierre rápido general por día completo y activar manualmente el código promocional CODE en la web oficial.",
+      "correct_letter": "B",
+      "why": "El procedimiento específico indica seleccionar todas las tarifas a cerrar (AG, EBI, Estándar, Directo y todos sus regímenes) para todos los canales, dejando sin seleccionar la tarifa NR. Posteriormente se confirma que la tarifa NR y sus regímenes quedan activos sin ningún cierre marcado, comprobando su visibilidad en web y OTAs."
+    },
+    {
+      "id": 391,
+      "departamento": "Recepción",
+      "categoria": "Reservas y Sistemas",
+      "submodulo": "Auditoría y Control",
+      "nivel": "Intermedio",
+      "texto": "Una vez aplicado cualquier cierre de disponibilidad o tarifas en INVENTORY, ¿cuál es el procedimiento de control obligatorio que debe realizar recepción?",
+      "A": "Anotarlo exclusivamente en el parte de relevo de turno y esperar a la auditoría nocturna para la confirmación automática.",
+      "B": "Reflejar obligatoriamente el cierre en el calendario de ocupación y verificar su correcta aplicación en el panel interno, la web oficial y las principales OTAs.",
+      "C": "Enviar un correo a la dirección de ambos hoteles y bloquear el motor de reservas durante 15 minutos para evitar solapamientos.",
+      "D": "Comprobar únicamente el PMS local, ya que el volcado al Channel Manager y a los canales externos es instantáneo e infalible.",
+      "correct_letter": "B",
+      "why": "Según el Procedimiento de Control del manual, todos los cierres deben reflejarse obligatoriamente en el calendario de ocupación para comprobación visual, y es imprescindible verificar siempre que se han aplicado correctamente en el Panel de Ocupación Interno, la Web Oficial y las Principales OTAs."
     }
   ]
 };
