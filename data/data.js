@@ -1,8 +1,8 @@
 // Autogenerado a partir de data/plantilla_preguntas_unica.csv
-// Actualizado: 2026-12-21T14:17:45+00:00 (387 preguntas)
+// Actualizado: 2026-12-22T13:36:55+00:00 (395 preguntas)
 window.QUIZ = {
-  "count": 387,
-  "updated_at": "2026-12-21T14:17:45+00:00",
+  "count": 395,
+  "updated_at": "2026-12-22T13:36:55+00:00",
   "questions": [
     {
       "id": 1,
@@ -5468,6 +5468,120 @@ window.QUIZ = {
       "D": "Comprobar únicamente el PMS local, ya que el volcado al Channel Manager y a los canales externos es instantáneo e infalible.",
       "correct_letter": "B",
       "why": "Según el Procedimiento de Control del manual, todos los cierres deben reflejarse obligatoriamente en el calendario de ocupación para comprobación visual, y es imprescindible verificar siempre que se han aplicado correctamente en el Panel de Ocupación Interno, la Web Oficial y las Principales OTAs."
+    },
+    {
+      "id": 392,
+      "departamento": "Recepción",
+      "categoria": "Seguridad",
+      "submodulo": "Autoprotección y Emergencias",
+      "nivel": "Intermedio",
+      "texto": "Al configurar la grabación de tarjetas especiales en el software Onity HT28w (Tarjetas especiales → Grabar Tarjetas de Repuesto), ¿cuáles son las recomendaciones oficiales y las condiciones de caducidad establecidas en el manual?",
+      "A": "Grabar un mínimo de 3 tarjetas programadoras y tarjetas de repuesto equivalentes al total de habitaciones, fijando caducidad de 24 horas.",
+      "B": "Grabar un mínimo de 3 tarjetas programadoras y tarjetas de repuesto por al menos el doble del número de habitaciones, todas sin fecha de caducidad.",
+      "C": "Grabar 1 tarjeta programadora por planta y tarjetas de repuesto asignadas nominativamente a cada habitación con caducidad mensual.",
+      "D": "Grabar 5 tarjetas programadoras y tarjetas de repuesto exactas al número de habitaciones, renovando la fecha de caducidad en cada turno.",
+      "correct_letter": "B",
+      "why": "Según las recomendaciones de Onity reflejadas en el manual, se debe especificar un mínimo de 3 tarjetas programadoras y al menos el doble de tarjetas de repuesto que el número de habitaciones. Todas ellas se graban sin fecha de caducidad al no ser nominativas y poder reutilizarse.",
+      "imagen": "https://blogger.googleusercontent.com/img/a/AVvXsEhXU4Xxmi3EDbyuubkMOL4ZmZB60BcWzNUIe6XvDcL1mrdtR8AIQfpYHONvuVsXM59Y810dZPKjy1NxY_g7iH3_R41fWu84fJYYMuay_3y8GBUJEDxAfIQtYJxXhVkovcQgtts0aae7clXArKziOfnOVHR_N6mf3Zo9-L9cbjf0Fg-QkCMXbuwMssY0fMLk",
+      "imagen_explicacion": "https://blogger.googleusercontent.com/img/a/AVvXsEhXU4Xxmi3EDbyuubkMOL4ZmZB60BcWzNUIe6XvDcL1mrdtR8AIQfpYHONvuVsXM59Y810dZPKjy1NxY_g7iH3_R41fWu84fJYYMuay_3y8GBUJEDxAfIQtYJxXhVkovcQgtts0aae7clXArKziOfnOVHR_N6mf3Zo9-L9cbjf0Fg-QkCMXbuwMssY0fMLk"
+    },
+    {
+      "id": 393,
+      "departamento": "Recepción",
+      "categoria": "Seguridad",
+      "submodulo": "Autoprotección y Emergencias",
+      "nivel": "Intermedio",
+      "texto": "En una situación de emergencia que requiere abrir una cerradura Onity utilizando una tarjeta de repuesto (sin usar el programador portátil), ¿cuál es el procedimiento paso a paso que debe realizar el recepcionista directamente en la puerta?",
+      "A": "Pasar directamente la tarjeta de repuesto por la cerradura para que detecte el chip de emergencia y libere el pestillo.",
+      "B": "Pasar primero la tarjeta programadora (hasta que se enciendan las luces roja y verde) y, a continuación, pasar la tarjeta de repuesto para programarla como cliente.",
+      "C": "Mantener presionada la tarjeta de repuesto durante 5 segundos en el lector hasta que la luz verde quede fija.",
+      "D": "Insertar la tarjeta programadora, retirarla cuando suene un pitido largo y entregar esa misma tarjeta programadora al huésped.",
+      "correct_letter": "B",
+      "why": "El procedimiento de emergencia exige pasar primero la tarjeta programadora por la cerradura afectada (se encenderán las dos luces: roja y verde). Con las luces encendidas, se pasa la tarjeta de repuesto, quedando esta programada sin caducidad para ser entregada al cliente."
+    },
+    {
+      "id": 394,
+      "departamento": "Recepción",
+      "categoria": "Reservas y Sistemas",
+      "submodulo": "Software PMS",
+      "nivel": "Avanzado",
+      "texto": "Al descargar la información del programador portátil desde el menú Mantenimiento → Cargar Programador Portátil, ¿qué diferencia operativa existe entre seleccionar la opción 'Leer' y la opción 'Cargar'?",
+      "A": "'Leer' transfiere las aperturas al PMS y 'Cargar' descarga el firmware del dispositivo.",
+      "B": "'Leer' permite visualizar los registros en pantalla, mientras que 'Cargar' transfiere los registros al sistema y borra la memoria del dispositivo tras confirmar.",
+      "C": "'Leer' requiere tener el conector USB desenchufado y 'Cargar' exige conexión a la cerradura física.",
+      "D": "'Leer' elimina los datos de aperturas antiguas y 'Cargar' duplica los registros para la auditoría de nocturno.",
+      "correct_letter": "B",
+      "why": "En la lectura de registros de aperturas, 'Leer' permite únicamente la visualización en pantalla, mientras que 'Cargar' realiza la transferencia de los registros y borra la memoria del programador portátil tras la confirmación del usuario."
+    },
+    {
+      "id": 395,
+      "departamento": "Recepción",
+      "categoria": "Seguridad",
+      "submodulo": "Autoprotección y Emergencias",
+      "nivel": "Intermedio",
+      "texto": "Ante una queja de un huésped sobre malestar gastrointestinal atribuido a la comida del hotel, ¿cómo debe actuar el recepcionista a nivel de comunicación y atención según el protocolo?",
+      "A": "Confirmar de inmediato que se investigará el plato consumido y ofrecer una compensación en factura para mitigar el impacto reputacional.",
+      "B": "Escuchar sin emitir juicios ni confirmar causas, registrar los datos y responder con el argumento oficial, tratando solo con el responsable si es un grupo.",
+      "C": "Sugerir al huésped que el malestar suele responder a un virus estomacal ajeno a la cocina hasta que Dirección autorice el parte interno.",
+      "D": "Exigir al cliente la entrega inmediata del parte médico de urgencias como requisito previo para notificar a la Dirección y a Cocina.",
+      "correct_letter": "B",
+      "why": "El protocolo indica actuar rápido y sin juicios, registrar la incidencia, notificar a Dirección y limitarse estrictamente a la frase oficial: 'Nuestro equipo está siguiendo los protocolos y colaborando con las autoridades sanitarias'. En grupos, se debe hablar únicamente con el responsable designado."
+    },
+    {
+      "id": 396,
+      "departamento": "Recepción",
+      "categoria": "Seguridad",
+      "submodulo": "Autoprotección y Emergencias",
+      "nivel": "Avanzado",
+      "texto": "¿En qué caso especifica el protocolo que la Dirección del hotel contactará directamente con las autoridades de Sanidad?",
+      "A": "Desde el primer cliente afectado que entregue copia del parte médico de urgencias.",
+      "B": "Únicamente si el traslado al hospital se realiza en ambulancia del 112.",
+      "C": "Cuando el número de personas afectadas sea superior a 2 casos con síntomas similares.",
+      "D": "Solo cuando el responsable del grupo o agencia presente una reclamación legal formal.",
+      "correct_letter": "C",
+      "why": "En el punto 8 ('Informe final y seguimiento') se establece textualmente que se contactará con Sanidad si el número de casos lo requiere, indicando específicamente que sea más de 2 casos con síntomas similares (>2 casos)."
+    },
+    {
+      "id": 397,
+      "departamento": "Recepción",
+      "categoria": "Seguridad",
+      "submodulo": "Autoprotección y Emergencias",
+      "nivel": "Intermedio",
+      "texto": "Un huésped sufre un desmayo repentino en el hall de recepción. ¿Cuál es el procedimiento exacto y el límite de actuación que debe aplicar el recepcionista según el protocolo?",
+      "A": "Mover inmediatamente al huésped a la oficina interna para no inquietar al resto de clientes, darle agua e informar a Dirección.",
+      "B": "Acostarlo boca arriba, elevarle las piernas, ventilar la zona, aflojar ropa y no dar nada por boca ni administrar medicamentos; llamar al 112 si no recupera en 1 minuto o respira mal.",
+      "C": "Suministrarle un analgésico o tónico del botiquín si está consciente, incorporarlo sentado y avisar al 112 de inmediato.",
+      "D": "Colocarlo de lado en posición de seguridad desde el primer segundo sin mover las piernas y esperar 5 minutos antes de tomar cualquier medida.",
+      "correct_letter": "B",
+      "why": "El protocolo indica que ante un desmayo se debe acostar a la persona boca arriba, elevar piernas, ventilar y aflojar ropa. Si no recupera en 1 min o respira mal, llamar al 112. Está estrictamente prohibido dar nada por boca o administrar medicamentos."
+    },
+    {
+      "id": 398,
+      "departamento": "Recepción",
+      "categoria": "Seguridad",
+      "submodulo": "Autoprotección y Emergencias",
+      "nivel": "Intermedio",
+      "texto": "Ante un caso de atragantamiento en el que la víctima no puede hablar ni toser, ¿cuál es el protocolo operativo de actuación antes de la llegada de asistencia médica?",
+      "A": "Dar un vaso de agua inmediatamente y realizar 10 compresiones abdominales continuas sin golpear la espalda.",
+      "B": "Iniciar RCP de forma inmediata desde el primer momento y buscar medicamentos en el botiquín de recepción.",
+      "C": "Animarle a toser si puede; si no puede toser/hablar, alternar 5 golpes en la espalda con 5 maniobras de Heimlich y, si pierde la conciencia, llamar al 112 e iniciar RCP.",
+      "D": "Esperar 5 minutos observando si se soluciona solo antes de intervenir o avisar al 112 para no generar alarma.",
+      "correct_letter": "C",
+      "why": "El manual establece que si el afectado tose se le debe animar a toser. Si no puede hablar ni toser, se deben dar 5 golpes en la espalda y 5 maniobras de Heimlich de forma alternada. Si pierde la conciencia, se inicia RCP y se llama al 112."
+    },
+    {
+      "id": 399,
+      "departamento": "Recepción",
+      "categoria": "Seguridad",
+      "submodulo": "Autoprotección y Emergencias",
+      "nivel": "Básico",
+      "texto": "Un cliente acude a recepción solicitando un paracetamol o ibuprofeno del botiquín del hotel para un dolor de cabeza. ¿Cuál es la postura legal y operativa que exige el manual?",
+      "A": "Facilitarle el medicamento siempre que esté dentro de la fecha de caducidad y anotarlo en el registro del botiquín.",
+      "B": "No administrar ningún tipo de medicamento bajo ningún concepto, limitando la ayuda a primeros auxilios básicos y avisando al 112 si la situación es grave.",
+      "C": "Entregarle el medicamento únicamente si el cliente firma una exención de responsabilidad en el documento de incidencias de recepción.",
+      "D": "Suministrar únicamente medicamentos de venta libre previa autorización telefónica de Dirección o del responsable de turno.",
+      "correct_letter": "B",
+      "why": "Los límites legales y el protocolo del hotel son explícitos: el personal de recepción tiene prohibido administrar cualquier tipo de medicamento. La labor se limita a primeros auxilios básicos, avisar al 112 si es necesario y registrar la incidencia."
     }
   ]
 };
