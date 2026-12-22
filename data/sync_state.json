@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "last_run": "2026-12-21T14:17:45+00:00",
+  "last_run": "2026-12-22T13:36:55+00:00",
   "protocols": {
     "f3c398578147": {
       "title": "Procedimiento operativo - Organización, seguimiento y resolución durante el turno de Recepción",
@@ -1616,6 +1616,46 @@
       "question_ids": [
         390,
         391
+      ]
+    },
+    "a3863d207072": {
+      "title": "🖥️ Presentación del PMS",
+      "section": "3.4.1",
+      "updated": "2026-05-25T10:38:06.821Z",
+      "hash": "caae2a84521b5e90",
+      "question_ids": [],
+      "skipped_non_operational": true
+    },
+    "8259493ec478": {
+      "title": "🔐 Manual: Grabación de Tarjetas de Emergencia y Repuesto",
+      "section": "3.4.3",
+      "updated": "2026-05-25T10:25:02.723Z",
+      "hash": "80f023189aa58198",
+      "question_ids": [
+        392,
+        393,
+        394
+      ]
+    },
+    "6be869ed0f70": {
+      "title": "🛑 Protocolo de actuación 🛑 Posible intoxicación alimentaria",
+      "section": "5.1.5",
+      "updated": "2026-05-25T10:22:33.716Z",
+      "hash": "314b2f8fdfa35a7e",
+      "question_ids": [
+        395,
+        396
+      ]
+    },
+    "8c20b347f344": {
+      "title": "👨‍⚕️ Primeros auxilios y emergencias varias",
+      "section": "5.1.3",
+      "updated": "2026-05-25T10:22:11.378Z",
+      "hash": "65aa3f5bba970b83",
+      "question_ids": [
+        397,
+        398,
+        399
       ]
     }
   }
