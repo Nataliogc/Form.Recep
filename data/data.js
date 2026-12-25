@@ -1,8 +1,8 @@
 // Autogenerado a partir de data/plantilla_preguntas_unica.csv
-// Actualizado: 2026-12-24T13:15:42+00:00 (395 preguntas)
+// Actualizado: 2026-12-25T13:08:36+00:00 (397 preguntas)
 window.QUIZ = {
-  "count": 395,
-  "updated_at": "2026-12-24T13:15:42+00:00",
+  "count": 397,
+  "updated_at": "2026-12-25T13:08:36+00:00",
   "questions": [
     {
       "id": 1,
@@ -5582,6 +5582,36 @@ window.QUIZ = {
       "D": "Suministrar únicamente medicamentos de venta libre previa autorización telefónica de Dirección o del responsable de turno.",
       "correct_letter": "B",
       "why": "Los límites legales y el protocolo del hotel son explícitos: el personal de recepción tiene prohibido administrar cualquier tipo de medicamento. La labor se limita a primeros auxilios básicos, avisar al 112 si es necesario y registrar la incidencia."
+    },
+    {
+      "id": 400,
+      "departamento": "Recepción",
+      "categoria": "Seguridad",
+      "submodulo": "Autoprotección y Emergencias",
+      "nivel": "Intermedio",
+      "texto": "Tras comprobar que un salto de alarma ha sido una falsa alarma y silenciar el pitido en el panel LONDON, ¿cuál es el procedimiento exacto para rearmar la central?",
+      "A": "Pulsar el botón RESET directamente y mantenerlo presionado durante 10 segundos.",
+      "B": "Pulsar MENÚ, introducir el código 027, pulsar ENTER y mantener pulsado RESET durante al menos 3 segundos.",
+      "C": "Pulsar MENÚ, introducir el código 1234, pulsar ENTER y pulsar una sola vez el botón RESET.",
+      "D": "Pulsar la tecla de silencio dos veces consecutivas e introducir la clave de recepción 0000.",
+      "correct_letter": "B",
+      "why": "El manual operativo especifica que para rearmar la central tras un falso aviso se debe silenciar el pitido, pulsar MENÚ, teclear el código 027 seguido de ENTER, y finalmente pulsar y mantener RESET durante al menos 3 segundos.",
+      "imagen": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgioy8-zFY1QyMTJZBF4ogzmud3EPyvZJ6nKCX4u7JUZDWXu6JkgcxoyY3iXvDbFneTJJqhBJPgHiXhCoEwjRMgg8pPmHmtNfJdeqNywTuHZ2HGjZfadP3Pj607Vx3QNcoBYT2NEYJNoBk31xkijePMXE3VRWmVuT-Tv6lGgyrePwFxjxLCm7F2q6BQ8AFT/s1600/Panel%20LONDON%20alarmas.jpg",
+      "imagen_explicacion": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgioy8-zFY1QyMTJZBF4ogzmud3EPyvZJ6nKCX4u7JUZDWXu6JkgcxoyY3iXvDbFneTJJqhBJPgHiXhCoEwjRMgg8pPmHmtNfJdeqNywTuHZ2HGjZfadP3Pj607Vx3QNcoBYT2NEYJNoBk31xkijePMXE3VRWmVuT-Tv6lGgyrePwFxjxLCm7F2q6BQ8AFT/s1600/Panel%20LONDON%20alarmas.jpg"
+    },
+    {
+      "id": 401,
+      "departamento": "Recepción",
+      "categoria": "Seguridad",
+      "submodulo": "Autoprotección y Emergencias",
+      "nivel": "Intermedio",
+      "texto": "Si se ha anulado una zona del panel LONDON por una avería técnica conocida y posteriormente se realiza un RESET en la central, ¿qué ocurre con dicha zona?",
+      "A": "Permanece anulada de forma fija hasta que el servicio técnico introduzca su código de mantenimiento.",
+      "B": "El sistema entra en bloqueo de seguridad y obliga a reiniciar eléctricamente el panel.",
+      "C": "Todas las zonas vuelven a estar activas tras el RESET, por lo que es necesario volver a anular la zona si la incidencia persiste.",
+      "D": "La zona queda en modo prueba durante 24 horas y no volverá a disparar la sirena.",
+      "correct_letter": "C",
+      "why": "El protocolo advierte expresamente que al hacer RESET todas las zonas vuelven a estar activas, incluidas las que habían sido previamente anuladas, por lo que se deben anular de nuevo si la avería técnica continúa."
     }
   ]
 };

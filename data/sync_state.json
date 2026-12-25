@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "last_run": "2026-12-24T13:15:42+00:00",
+  "last_run": "2026-12-25T13:08:36+00:00",
   "protocols": {
     "f3c398578147": {
       "title": "Procedimiento operativo - Organización, seguimiento y resolución durante el turno de Recepción",
@@ -1656,6 +1656,16 @@
         397,
         398,
         399
+      ]
+    },
+    "41d175b3842d": {
+      "title": "🛎️ Central de alarmas",
+      "section": "5.1.1",
+      "updated": "2026-05-25T10:20:04.513Z",
+      "hash": "5c465e910494ec58",
+      "question_ids": [
+        400,
+        401
       ]
     }
   }
