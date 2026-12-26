@@ -1,8 +1,8 @@
 // Autogenerado a partir de data/plantilla_preguntas_unica.csv
-// Actualizado: 2026-12-25T13:08:36+00:00 (397 preguntas)
+// Actualizado: 2026-12-26T12:30:16+00:00 (401 preguntas)
 window.QUIZ = {
-  "count": 397,
-  "updated_at": "2026-12-25T13:08:36+00:00",
+  "count": 401,
+  "updated_at": "2026-12-26T12:30:16+00:00",
   "questions": [
     {
       "id": 1,
@@ -5612,6 +5612,62 @@ window.QUIZ = {
       "D": "La zona queda en modo prueba durante 24 horas y no volverá a disparar la sirena.",
       "correct_letter": "C",
       "why": "El protocolo advierte expresamente que al hacer RESET todas las zonas vuelven a estar activas, incluidas las que habían sido previamente anuladas, por lo que se deben anular de nuevo si la avería técnica continúa."
+    },
+    {
+      "id": 402,
+      "departamento": "Recep-Cumbria",
+      "categoria": "Reservas y Sistemas",
+      "submodulo": "Tarifas y Políticas",
+      "nivel": "Intermedio",
+      "texto": "¿Cómo debe proceder el equipo de recepción de Cumbria Spa&Hotel al recibir una reserva con tarifa No Reembolsable (NR) procedente de canales como Booking o Expedia?",
+      "A": "El cobro se procesa de forma automática a través de la pasarela de pago online del hotel.",
+      "B": "Se debe enviar un enlace de pago mediante SoulGuest y conceder 1 hora de cortesía en LogChannel.",
+      "C": "Se debe realizar el cargo manualmente en recepción a la tarjeta de crédito facilitada en la reserva.",
+      "D": "No se realiza ningún cobro por adelantado y se marca como 'depósito requerido' en el PMS.",
+      "correct_letter": "C",
+      "why": "En Cumbria Spa&Hotel, solo las reservas realizadas a través de la web directa utilizan la pasarela de pago online automático. Para las reservas NR procedentes de Booking y Expedia, el recepcionista debe realizar el cargo manualmente a la tarjeta facilitada."
+    },
+    {
+      "id": 403,
+      "departamento": "Recepción",
+      "categoria": "Reservas y Sistemas",
+      "submodulo": "Tarifas y Políticas",
+      "nivel": "Intermedio",
+      "texto": "En reservas con Tarifa EBI (Garantía Flexible) que entran con más de 7 días de antelación respecto a la fecha de llegada, ¿cuál es el procedimiento correcto respecto al release?",
+      "A": "Se debe registrar manualmente un release de 24 horas y realizar un cargo inmediato del 50%.",
+      "B": "Se indica manualmente un release de 7 días antes de la llegada, sin cobrar salvo cancelación fuera de plazo o No Show.",
+      "C": "Se marca automáticamente como No Reembolsable desde la entrada de la reserva.",
+      "D": "Se marca la casilla de 'depósito requerido' en el PMS para habilitar el cobro por pasarela.",
+      "correct_letter": "B",
+      "why": "Para la Tarifa EBI con antelación superior a 7 días, debe indicarse manualmente el release de cancelación gratuita a 7 días antes de la llegada. Si entra con menos de 7 días, se considera No Reembolsable y se cobra de inmediato."
+    },
+    {
+      "id": 404,
+      "departamento": "Recepción",
+      "categoria": "Reservas y Sistemas",
+      "submodulo": "Tarifas y Políticas",
+      "nivel": "Avanzado",
+      "texto": "Para la revisión diaria por la mañana de las reservas pendientes de pago fuera de release, ¿cuál es la ruta exacta y el filtro indicados en el manual dentro del PMS?",
+      "A": "PMS → Facturación → Cobros Pendientes → Filtrar por fecha de creación = hoy.",
+      "B": "PMS → Programas → Listados → Listados de Reservas → R2 Reservas fuera de release ➜ Filtrar por fecha de entrada = hoy.",
+      "C": "PMS → Recepción → Control de Garantías → Reservas No Reembolsables ➜ Filtrar por canal.",
+      "D": "PMS → Listados → Pasarela de Pago → Enlaces Caducados ➜ Filtrar por fecha de salida = hoy.",
+      "correct_letter": "B",
+      "why": "El manual establece revisar diariamente las reservas fuera de release accediendo en el PMS a Programas → Listados → Listados de Reservas → R2 Reservas fuera de release, filtrando por fecha de entrada = hoy para comprobar los casos manualmente."
+    },
+    {
+      "id": 405,
+      "departamento": "Recepción",
+      "categoria": "Reservas y Sistemas",
+      "submodulo": "Tarifas y Políticas",
+      "nivel": "Básico",
+      "texto": "Al gestionar reservas cuya garantía sea un Bono Requerido o provengan de Canales de Crédito (ej. Keytel, Hotelbeds, W2M, Smartbox, etc.), ¿qué regla del PMS debe respetarse estrictamente?",
+      "A": "Se debe realizar el cobro del 100% por tarjeta de forma manual el mismo día de la reserva.",
+      "B": "Nunca se deben marcar como 'depósito requerido' en el PMS, ya que la garantía la constituye el bono o acuerdo comercial.",
+      "C": "Se debe solicitar obligatoriamente una tarjeta de crédito del cliente para cobrar el 50% de garantía.",
+      "D": "Se deben marcar como tarifa EBI flexible con release de 24 horas.",
+      "correct_letter": "B",
+      "why": "El manual especifica claramente que en reservas de agencias con crédito o cofres/bonos regalo, la garantía es el propio bono o acuerdo comercial y NUNCA se deben marcar como 'depósito requerido' en el PMS."
     }
   ]
 };
