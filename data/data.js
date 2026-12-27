@@ -1,8 +1,8 @@
 // Autogenerado a partir de data/plantilla_preguntas_unica.csv
-// Actualizado: 2026-12-26T12:30:16+00:00 (401 preguntas)
+// Actualizado: 2026-12-27T12:45:42+00:00 (405 preguntas)
 window.QUIZ = {
-  "count": 401,
-  "updated_at": "2026-12-26T12:30:16+00:00",
+  "count": 405,
+  "updated_at": "2026-12-27T12:45:42+00:00",
   "questions": [
     {
       "id": 1,
@@ -5668,6 +5668,62 @@ window.QUIZ = {
       "D": "Se deben marcar como tarifa EBI flexible con release de 24 horas.",
       "correct_letter": "B",
       "why": "El manual especifica claramente que en reservas de agencias con crédito o cofres/bonos regalo, la garantía es el propio bono o acuerdo comercial y NUNCA se deben marcar como 'depósito requerido' en el PMS."
+    },
+    {
+      "id": 406,
+      "departamento": "Recepción",
+      "categoria": "Flujo de Recepción",
+      "submodulo": "Calidad e Incidencias",
+      "nivel": "Intermedio",
+      "texto": "Durante el turno de tarde, detectas una falta de información relevante en el cambio de turno previo que afecta la continuidad del servicio al huésped (Nivel Urgente 🟠). Según la guía operativa, ¿cuál es el procedimiento correcto de actuación?",
+      "A": "Anotar la incidencia en la agenda digital para que Dirección la revise el siguiente día laborable.",
+      "B": "Avisar en primer lugar a Dirección para recibir instrucciones y, al tratarse de continuidad entre turnos, contactar directamente con el turno anterior.",
+      "C": "Publicar inmediatamente la incidencia en el grupo general de WhatsApp exigiendo explicaciones al turno saliente.",
+      "D": "Llamar verbalmente y de forma inmediata a la Propiedad para movilizar al equipo de emergencias del hotel.",
+      "correct_letter": "B",
+      "why": "Para las incidencias de Nivel Urgente (🟠), el procedimiento exige avisar primero a Dirección para recibir instrucciones y, si afecta a la continuidad entre turnos, contactar directamente con el turno anterior. El uso de WhatsApp es secundario y solo si ayuda a resolver más rápido."
+    },
+    {
+      "id": 407,
+      "departamento": "Recepción",
+      "categoria": "Flujo de Recepción",
+      "submodulo": "Calidad e Incidencias",
+      "nivel": "Avanzado",
+      "texto": "Un cliente presenta una reclamación formal en recepción y solicita explícitamente recibir una respuesta escrita del hotel. ¿Cómo se debe gestionar el envío de dicha contestación según el protocolo?",
+      "A": "Realizar una llamada telefónica dentro de las primeras 2 horas para explicar lo ocurrido y posterior envío por correo solo si el cliente insiste.",
+      "B": "Enviar la contestación por escrito en menos de 2 horas directamente por WhatsApp al teléfono personal del cliente.",
+      "C": "Responder siempre por escrito (nunca por teléfono) dentro de las primeras 2 horas para confirmar la recepción, previa validación de Dirección si requiere autorización.",
+      "D": "Anotar el correo en la agenda digital y esperar a la reunión semanal de Dirección para que ellos redacten la carta sin límite de tiempo.",
+      "correct_letter": "C",
+      "why": "El manual establece explícitamente que la respuesta a reclamaciones formales debe ser siempre por escrito (nunca por teléfono), confirmando/respondiendo en menos de 2 horas. Si requiere autorización de Dirección, debe enviarse antes a esta para su validación."
+    },
+    {
+      "id": 408,
+      "departamento": "Recepción",
+      "categoria": "Flujo de Recepción",
+      "submodulo": "Calidad e Incidencias",
+      "nivel": "Intermedio",
+      "texto": "Al registrar un evento en la plataforma habilitada del hotel, ¿cuándo se debe clasificar como 'Incidencia' y qué datos concretos se deben detallar de forma obligatoria?",
+      "A": "Cuando el cliente propone una mejora del servicio; se registra únicamente el nombre y la habitación del huésped.",
+      "B": "Cuando ocurre un hecho que pueda generar un comentario negativo o un riesgo legal; requiere detallar qué pasó, quién lo dijo, cuándo y dónde.",
+      "C": "Cuando hay un desacuerdo puntual del cliente con un servicio recibido; basta con indicar el importe de la compensación económica dada.",
+      "D": "Cuando hay una caída de los sistemas informáticos; se indica solo el número de ticket abierto con el servicio técnico 24h.",
+      "correct_letter": "B",
+      "why": "El documento define la 'Incidencia' dentro del registro de reclamaciones como hechos que puedan generar un comentario negativo o un riesgo legal, requiriendo una descripción lo más detallada posible exponiendo qué pasó, quién lo dijo, cuándo y dónde."
+    },
+    {
+      "id": 409,
+      "departamento": "Recepción",
+      "categoria": "Flujo de Recepción",
+      "submodulo": "Calidad e Incidencias",
+      "nivel": "Básico",
+      "texto": "Si surge un aviso leve o un recordatorio operativo que no requiere una respuesta o resolución inmediata (Nivel Notificación 🟡), ¿qué canal debe utilizar el recepcionista?",
+      "A": "Enviar un mensaje al grupo de WhatsApp de emergencias para asegurar que el equipo lo lea al instante.",
+      "B": "Anotar en la agenda digital o enviar un correo electrónico a la persona responsable para su revisión en horario de trabajo.",
+      "C": "Llamar por teléfono al Director en su tiempo de descanso para informarle de la novedad.",
+      "D": "Escalar de inmediato a Propiedad y pedir apoyo presencial a los recepcionistas del otro hotel.",
+      "correct_letter": "B",
+      "why": "Para el Nivel Notificación (🟡), al no requerir respuesta inmediata, la norma indica anotarlo en la agenda digital o mandar un e-mail para su revisión en horario laboral, respetando el descanso del personal y usando los canales adecuados."
     }
   ]
 };

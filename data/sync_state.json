@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "last_run": "2026-12-26T12:30:15+00:00",
+  "last_run": "2026-12-27T12:45:42+00:00",
   "protocols": {
     "f3c398578147": {
       "title": "Procedimiento operativo - Organización, seguimiento y resolución durante el turno de Recepción",
@@ -1678,6 +1678,18 @@
         403,
         404,
         405
+      ]
+    },
+    "bc08f591e7fb": {
+      "title": "🚨 Gestión de incidencias",
+      "section": "2.3.1",
+      "updated": "2026-05-25T10:13:50.714Z",
+      "hash": "9d9300d45f1238e6",
+      "question_ids": [
+        406,
+        407,
+        408,
+        409
       ]
     }
   }
