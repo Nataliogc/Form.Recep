@@ -1,8 +1,8 @@
 // Autogenerado a partir de data/plantilla_preguntas_unica.csv
-// Actualizado: 2026-12-28T15:37:22+00:00 (405 preguntas)
+// Actualizado: 2026-12-29T14:36:30+00:00 (412 preguntas)
 window.QUIZ = {
-  "count": 405,
-  "updated_at": "2026-12-28T15:37:22+00:00",
+  "count": 412,
+  "updated_at": "2026-12-29T14:36:30+00:00",
   "questions": [
     {
       "id": 1,
@@ -5724,6 +5724,104 @@ window.QUIZ = {
       "D": "Escalar de inmediato a Propiedad y pedir apoyo presencial a los recepcionistas del otro hotel.",
       "correct_letter": "B",
       "why": "Para el Nivel Notificación (🟡), al no requerir respuesta inmediata, la norma indica anotarlo en la agenda digital o mandar un e-mail para su revisión en horario laboral, respetando el descanso del personal y usando los canales adecuados."
+    },
+    {
+      "id": 410,
+      "departamento": "Recepción",
+      "categoria": "Seguridad",
+      "submodulo": "Autoprotección y Emergencias",
+      "nivel": "Intermedio",
+      "texto": "Un huésped acude a recepción muy alterado afirmando que le han sustraído un reloj de la habitación y exige que le muestren de inmediato las grabaciones de las cámaras de seguridad del pasillo. ¿Cómo debe actuar el recepcionista según el protocolo?",
+      "A": "Mostrarle las grabaciones directamente en el monitor de recepción para calmarle, siempre que esté presente el responsable de turno.",
+      "B": "Inspeccionar la habitación y caja fuerte junto al cliente y dos empleados; negarse a entregar o mostrar grabaciones a particulares, informando de que solo se facilitarán a la policía si lo solicita oficialmente.",
+      "C": "Solicitarle que cumplimente una hoja de reclamaciones interna y facilitarle un duplicado de las grabaciones en un soporte USB previa firma de confidencialidad.",
+      "D": "Revisar las cámaras en privado con el cliente en el despacho de Dirección y aplicar de inmediato una compensación en la factura.",
+      "correct_letter": "B",
+      "why": "El protocolo de robo o hurto establece inspeccionar la estancia y caja fuerte con el cliente y dos empleados. Asimismo, prohíbe tajantemente entregar o mostrar grabaciones de seguridad a particulares, reservándolas exclusivamente a las fuerzas de seguridad bajo solicitud oficial."
+    },
+    {
+      "id": 411,
+      "departamento": "Recepción",
+      "categoria": "Seguridad",
+      "submodulo": "Autoprotección y Emergencias",
+      "nivel": "Intermedio",
+      "texto": "El departamento de pisos reporta que un cliente ha roto intencionadamente el televisor y el espejo del baño antes de marcharse. Respecto a la gestión económica del incidente, ¿qué establece taxativamente el protocolo de recepción?",
+      "A": "Cargar inmediatamente el importe estimado de los daños en la tarjeta de crédito de garantía del PMS antes de que el cliente abandone las instalaciones.",
+      "B": "Retener la fianza en efectivo o el equipaje en consigna hasta que el cliente abone el presupuesto de reposición.",
+      "C": "Informar a Dirección antes de cualquier cargo, documentar todo con fotografías y testimonios, y no efectuar cargos automáticos sin consentimiento o confirmación por escrito.",
+      "D": "Emitir una factura extraordinaria con recargo por vandalismo y remitirla directamente a la aseguradora del cliente sin consultar con Dirección.",
+      "correct_letter": "C",
+      "why": "El protocolo exige documentar los daños con fotos y testimonios, custodiar los objetos e informar siempre a Dirección antes de realizar cargos, prohibiendo expresamente efectuar cargos automáticos sin confirmación o consentimiento por escrito."
+    },
+    {
+      "id": 412,
+      "departamento": "Recepción",
+      "categoria": "Seguridad",
+      "submodulo": "Autoprotección y Emergencias",
+      "nivel": "Básico",
+      "texto": "En caso de declararse un incendio en una de las plantas del hotel y activarse el plan de evacuación, ¿cuáles son las directrices de seguridad que debe recordar y coordinar el personal de recepción?",
+      "A": "Evacuar siguiendo las rutas señalizadas en verde, prohibir terminantemente el uso de ascensores y cerrar las puertas al salir.",
+      "B": "Utilizar el ascensor de servicio para desalojar prioritariamente a personas con movilidad reducida y mantener las puertas de las habitaciones abiertas para disipar el humo.",
+      "C": "Intentar sofocar el fuego con extintores con independencia de su magnitud antes de llamar al 112 o activar la alarma general.",
+      "D": "Dirigir a los clientes hacia la azotea del edificio y esperar instrucciones del servicio de mantenimiento por megafonía.",
+      "correct_letter": "A",
+      "why": "El protocolo ante incendios indica activar alarma y 112, evacuar por rutas señalizadas (señales verdes), prohibir el uso de ascensores, cerrar puertas al salir para evitar la propagación y coordinarse con Dirección y jefe de emergencia."
+    },
+    {
+      "id": 413,
+      "departamento": "Recepción",
+      "categoria": "Reservas y Sistemas",
+      "submodulo": "Tarifas y Políticas",
+      "nivel": "Intermedio",
+      "texto": "Al registrar una reserva vinculada a un evento con tarifa especial CODE en el PMS, ¿cómo debe gestionarse la tarifa y qué consideración económica aplica?",
+      "A": "Se introduce el importe acordado manualmente en la pestaña de tarifa y se añade una comisión estándar de intermediación para la agencia.",
+      "B": "Se selecciona la agencia correspondiente al evento para que cargue automáticamente la tarifa CODE, sin aplicar comisiones al tratarse de una tarifa neta.",
+      "C": "Se selecciona la tarifa BAR disponible y se anota el precio especial cerrado en el campo de observaciones para que lo facture el turno de noche.",
+      "D": "Se aplica un código de descuento promocional sobre la tarifa flexible del día y se deduce un 15% de comisión por gestión de grupos.",
+      "correct_letter": "B",
+      "why": "El procedimiento en PMS indica que al seleccionar la agencia del evento aparecerá automáticamente la tarifa CODE. Además, al ser tarifas netas, no generan ni se les debe aplicar comisión."
+    },
+    {
+      "id": 414,
+      "departamento": "Recepción",
+      "categoria": "Reservas y Sistemas",
+      "submodulo": "Tarifas y Políticas",
+      "nivel": "Intermedio",
+      "texto": "De acuerdo con el procedimiento de tarifas CODE, ¿cuál es la política de cancelación establecida por defecto y qué restricción operativa existe en el PMS?",
+      "A": "La cancelación es no reembolsable desde el momento de la confirmación y se debe desglosar el precio por noche en el campo observaciones.",
+      "B": "La cancelación es gratuita hasta las 18:00 horas del mismo día de llegada y se debe registrar el código del evento en observaciones.",
+      "C": "La cancelación es por defecto de 1 día antes (salvo acuerdo previo) y está estrictamente prohibido escribir el importe de la tarifa en observaciones.",
+      "D": "La cancelación por defecto exige 7 días de preaviso y es obligatorio detallar el régimen alimenticio acordado dentro del campo de observaciones.",
+      "correct_letter": "C",
+      "why": "El protocolo marca que la cancelación por defecto es 1 día antes (salvo acuerdo previo) y estipula expresamente: 'Observaciones: Prohibido escribir la tarifa aquí; usar campos designados'."
+    },
+    {
+      "id": 415,
+      "departamento": "Recepción",
+      "categoria": "Reservas y Sistemas",
+      "submodulo": "Software PMS",
+      "nivel": "Básico",
+      "texto": "Al tramitar la creación de una ficha de empresa o agencia en el sistema, ¿cuál es el criterio prioritario y el paso obligatorio antes de generar una nueva?",
+      "A": "Buscar prioritariamente por la razón social completa incluyendo siglas (S.L./S.A.); si no coincide con exactitud, se genera una ficha nueva.",
+      "B": "Buscar en primer lugar por el N.I.F. por ser el identificador único más fiable; si ya existe, no se crea ninguna ficha nueva.",
+      "C": "Revisar la población y, si la dirección es distinta a la registrada anteriormente, generar una ficha secundaria con el mismo N.I.F.",
+      "D": "Introducir directamente los datos y, en caso de que el sistema advierta coincidencia, pulsar continuar creando un código alternativo.",
+      "correct_letter": "B",
+      "why": "El N.I.F. es el identificador único y el dato más fiable. Si el N.I.F. ya existe en el sistema, bajo ninguna circunstancia se debe crear una ficha nueva, aunque existan variaciones en la razón social o dirección."
+    },
+    {
+      "id": 416,
+      "departamento": "Recepción",
+      "categoria": "Reservas y Sistemas",
+      "submodulo": "Software PMS",
+      "nivel": "Intermedio",
+      "texto": "Durante el proceso de alta de una empresa, el sistema muestra el aviso: 'Existe una Empresa/Agencia (cod. XXXXX) con el mismo NIF'. ¿Cuál es la pauta operativa inmediata que debe seguirse?",
+      "A": "No continuar ni crear una ficha nueva; se debe utilizar la ficha existente indicada por el sistema o consultar con el responsable.",
+      "B": "Añadir un sufijo al nombre de la empresa (por ejemplo, 'S.L.' o la ciudad) para permitir que el sistema cree el registro sin error.",
+      "C": "Ignorar la advertencia si el cliente insiste en que se trata de una delegación diferente y forzar el guardado de la ficha.",
+      "D": "Dejar el campo del N.I.F. en blanco temporalmente para terminar la reserva y pasar nota a Administración para su asignación.",
+      "correct_letter": "A",
+      "why": "El manual establece tajantemente que ante el aviso de NIF duplicado la acción inmediata es: no continuar, no crear una nueva ficha y usar la ficha existente o consultar con el responsable/Administración."
     }
   ]
 };
