@@ -1,8 +1,8 @@
 // Autogenerado a partir de data/plantilla_preguntas_unica.csv
-// Actualizado: 2026-12-29T14:36:30+00:00 (412 preguntas)
+// Actualizado: 2026-12-30T13:43:51+00:00 (418 preguntas)
 window.QUIZ = {
-  "count": 412,
-  "updated_at": "2026-12-29T14:36:30+00:00",
+  "count": 418,
+  "updated_at": "2026-12-30T13:43:51+00:00",
   "questions": [
     {
       "id": 1,
@@ -5822,6 +5822,90 @@ window.QUIZ = {
       "D": "Dejar el campo del N.I.F. en blanco temporalmente para terminar la reserva y pasar nota a Administración para su asignación.",
       "correct_letter": "A",
       "why": "El manual establece tajantemente que ante el aviso de NIF duplicado la acción inmediata es: no continuar, no crear una nueva ficha y usar la ficha existente o consultar con el responsable/Administración."
+    },
+    {
+      "id": 417,
+      "departamento": "Recepción",
+      "categoria": "Reservas y Sistemas",
+      "submodulo": "Gestión Individual",
+      "nivel": "Intermedio",
+      "texto": "¿Cuál es el protocolo operativo que debe aplicarse cuando se detecta una tarjeta de crédito denegada según la procedencia de la reserva?",
+      "A": "En Booking.com se envía un correo formal al cliente y en Sercotel/Web se marca como 'Tarjeta no válida' de forma inmediata.",
+      "B": "En Booking.com se marca inmediatamente como 'Tarjeta no válida', mientras que en reservas directas de Sercotel/Web se envía un aviso formal por correo electrónico solicitando una nueva garantía.",
+      "C": "En ambos casos se procede a la cancelación automática de la reserva en el PMS tras 15 minutos sin respuesta.",
+      "D": "En Booking.com se reclasifica la garantía como 'Antes de las 18:00 / Al contado' y en Sercotel/Web se aplica un cargo por penalización.",
+      "correct_letter": "B",
+      "why": "Según la sección 4.2.3 del manual, ante tarjetas denegadas en Booking.com se debe marcar inmediatamente como 'Tarjeta no válida', mientras que para Sercotel / Web se envía un aviso formal por correo electrónico pidiendo una nueva garantía."
+    },
+    {
+      "id": 418,
+      "departamento": "Recepción",
+      "categoria": "Reservas y Sistemas",
+      "submodulo": "Gestión Individual",
+      "nivel": "Avanzado",
+      "texto": "Tras haber completado el proceso de registro (check-in) y la presentación del huésped en recepción, ¿qué norma estipula la 'Regla de Oro' sobre la reserva?",
+      "A": "Se deben recalcular los descuentos aplicados según la ocupación real del hotel.",
+      "B": "Es obligatorio cambiar la garantía a 'Pago garantizado / Bono requerido'.",
+      "C": "No se deben realizar modificaciones estructurales en la reserva original.",
+      "D": "Se debe enviar una segunda confirmación por correo electrónico con los datos definitivos.",
+      "correct_letter": "C",
+      "why": "La sección 4.2.4 especifica textualmente como Regla de Oro: 'Una vez realizado el registro y presentada la persona, no se deben realizar modificaciones estructurales en la reserva original'."
+    },
+    {
+      "id": 419,
+      "departamento": "Spa",
+      "categoria": "Bonos Spa",
+      "submodulo": "Bonos Externos",
+      "nivel": "Avanzado",
+      "texto": "¿Cuál es el procedimiento correcto que debe seguir recepción al recibir una reserva telefónica o por email para un circuito de spa con cupón de Groupon?",
+      "A": "Acceder a Groupon Merchant, introducir el código del cupón para verificar que está 'Válido' y pulsar el botón verde 'Canjear' inmediatamente para asegurar el cobro.",
+      "B": "Verificar en Groupon Merchant que el estado es 'Válido' y que el bono corresponde al día solicitado, registrar la reserva en el sistema interno y NO canjear el cupón en ese momento.",
+      "C": "Registrar al cliente en el sistema interno del hotel y solicitarle que realice el canje directamente desde su aplicación de Groupon antes de finalizar la llamada.",
+      "D": "Canjear el cupón en Groupon Merchant introduciendo el código de seguridad e indicar al cliente que ya no podrá modificar la fecha de la reserva.",
+      "correct_letter": "B",
+      "why": "Al hacer la reserva previa por teléfono o email solo se realiza la VALIDACIÓN en Groupon Merchant para comprobar su estado y vigencia, registrando los datos en el sistema interno. El canje NUNCA debe realizarse al reservar, sino únicamente cuando el cliente acude presencialmente a disfrutar del servicio."
+    },
+    {
+      "id": 420,
+      "departamento": "Spa",
+      "categoria": "Bonos Spa",
+      "submodulo": "Bonos Externos",
+      "nivel": "Intermedio",
+      "texto": "Un cliente con reserva de Groupon no se presenta al circuito de spa (No-Show) ni canceló con las 12 horas de antelación requeridas. ¿Qué acción debe realizar recepción según la normativa de Groupon?",
+      "A": "Acceder a Groupon Merchant y pulsar 'Canjear' para cobrar la penalización por no presentarse.",
+      "B": "Escanear el cupón para marcarlo como utilizado y enviar una notificación de no presentación a administración.",
+      "C": "Registrar la ausencia en el sistema interno, informar al cliente si contacta posteriormente y NUNCA pulsar 'Canjear' ni escanear el cupón.",
+      "D": "Solicitar inmediatamente un reembolso del cupón a través de la plataforma de Groupon Merchant dentro de las primeras 48 horas.",
+      "correct_letter": "C",
+      "why": "La regla estricta de Groupon establece que un cupón solo se puede canjear cuando el servicio ha sido efectivamente prestado. Si el cliente no acude (No-Show), recepción debe registrar la ausencia en el sistema, pero NO debe canjear ni escanear el cupón bajo ninguna circunstancia."
+    },
+    {
+      "id": 421,
+      "departamento": "Spa",
+      "categoria": "Bonos Spa",
+      "submodulo": "Bonos Externos",
+      "nivel": "Intermedio",
+      "texto": "Un cliente se presenta en recepción un sábado con un bono de Groupon correspondiente a la tarifa de 'Lunes a Jueves'. ¿Cómo debe proceder el personal de recepción?",
+      "A": "Denegar la entrada al cliente e indicarle que debe cancelar su bono y comprar uno nuevo para fin de semana.",
+      "B": "Permitir el acceso sin coste adicional siempre que el aforo del circuito spa no esté al máximo.",
+      "C": "Cobrar la diferencia de precio entre el bono de entre semana y el de fin de semana en recepción antes de permitir su entrada al spa.",
+      "D": "Validar y canjear el cupón normalmente y solicitar a administración que emita un cargo posterior en la plataforma.",
+      "correct_letter": "C",
+      "why": "Si un cliente acude en fin de semana (viernes a domingo) presentando un bono adquirido para entre semana (lunes a jueves), la operativa exige cobrar la diferencia de precio en recepción antes de dar acceso al spa."
+    },
+    {
+      "id": 422,
+      "departamento": "Spa",
+      "categoria": "Bonos Spa",
+      "submodulo": "Bonos Externos",
+      "nivel": "Básico",
+      "texto": "Si un cliente acude a recepción del spa y manifiesta haber olvidado su bono impreso de Groupon, ¿cuál es el procedimiento operativo a seguir?",
+      "A": "Permitir el acceso tomando sus datos personales y solicitarle que envíe el documento por correo electrónico al finalizar el circuito.",
+      "B": "Ayudarle a localizar el bono en la app de Groupon (sección 'Mis Groupons'); si no lo demuestra ni lo presenta, no prestar el servicio.",
+      "C": "Buscar la reserva en el sistema del hotel y proceder al canje automático de cualquier cupón pendiente asociado a su nombre.",
+      "D": "Cobrarle la entrada a tarifa oficial de mostrador y tramitarle la devolución posterior a través de administración.",
+      "correct_letter": "B",
+      "why": "En caso de olvido, recepción debe guiar al cliente para buscar el cupón en la App de Groupon ('Mis Groupons' > seleccionar oferta). Si el cliente no muestra el bono, el servicio no debe ser prestado."
     }
   ]
 };
