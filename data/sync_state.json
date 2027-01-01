@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "last_run": "2026-12-31T13:57:03+00:00",
+  "last_run": "2027-01-01T14:35:24+00:00",
   "protocols": {
     "f3c398578147": {
       "title": "Procedimiento operativo - Organización, seguimiento y resolución durante el turno de Recepción",
@@ -1751,6 +1751,58 @@
         420,
         421,
         422
+      ]
+    },
+    "6acad18273ed": {
+      "title": "🔥 Actuación ante incendios",
+      "section": "5.1.2",
+      "updated": "2026-05-25T10:21:55.905Z",
+      "hash": "152a0ac12f0dde8d",
+      "question_ids": [
+        423,
+        424,
+        425
+      ]
+    },
+    "5658f3e6295a": {
+      "title": "NEGLIGENCIA EN LA ASIGNACIÓN DE HABITACIONES DE GRUPOS - PROTOCOLO OBLIGATORIO",
+      "section": "4.1.5",
+      "updated": "2026-05-25T10:10:18.351Z",
+      "hash": "14030635a6be694b",
+      "question_ids": [
+        426,
+        427,
+        428
+      ]
+    },
+    "15292450cff6": {
+      "title": "Tarifas y Condiciones 2026 👪 Grupos",
+      "section": "4.1.6",
+      "updated": "2026-05-24T17:33:12.792Z",
+      "hash": "90835bd9f3bba1fa",
+      "question_ids": [
+        429,
+        430,
+        431,
+        432
+      ]
+    },
+    "0a1b67cceb6e": {
+      "title": "📢 Prórroga Campaña Escapada Joven CLM",
+      "section": "6.1.3",
+      "updated": "",
+      "hash": "4e242519ba1f42ed",
+      "question_ids": [],
+      "skipped_non_operational": true
+    },
+    "6e167ee0d402": {
+      "title": "Protocolo de Registro – Grupos de Menores",
+      "section": "4.1.4",
+      "updated": "",
+      "hash": "93770528ae4aa483",
+      "question_ids": [
+        433,
+        434
       ]
     }
   }
